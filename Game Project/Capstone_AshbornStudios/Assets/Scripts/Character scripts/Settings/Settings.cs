@@ -70,6 +70,11 @@ public class Settings : MonoBehaviour
         FOVText.text = System.MathF.Round(fov, 1).ToString();
 
         float sensitivity = PlayerPrefs.GetFloat("Sensetivity");
+        if(sensitivity == 0)
+        {
+            sensitivity = 1;
+            PlayerPrefs.SetFloat("Sensetivity", sensitivity);
+        }
         SensitivitySlider.value = sensitivity;
         SensitivtyText.text = System.MathF.Round(sensitivity, 1).ToString();
     }

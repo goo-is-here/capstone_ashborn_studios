@@ -175,9 +175,10 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         clawsLeft[clawIndex].SetActive(true);
         clawsRight[clawIndex].SetActive(true);
     }
-        //save variables into game data
-        //Currently saving current scene, position per scene, damage of tool, durability of tool, max durability
-        public void SaveData(ref GameData data)
+
+    //save variables into game data
+    //Currently saving current scene, position per scene, damage of tool, durability of tool, max durability
+    public void SaveData(ref GameData data)
     {
         if(data != null)
         {
@@ -238,6 +239,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             
             isMoving = true;
         }
+
         //checks if nothing is stopping the player from moving such as a menu
         if (canMove)
         {
@@ -270,6 +272,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         }
         
     }
+
     //rotates the player object and camera
     public void Rotate(Vector2 rotationVector)
     {
@@ -285,6 +288,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         }
         
     }
+
     //jump function, can only jump when grounded and when you can move
     public void Jump()
     {
@@ -294,6 +298,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             isJumping = true;
         }
     }
+
     //update
     void Update()
     {
@@ -307,11 +312,13 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             StartCoroutine(mineCooldown());
         }
     }
+
     //late update for movement to assist with camera stuttering
     private void LateUpdate()
     {
         pos = transform.localPosition;
     }
+
     //dig function
     public void Dig()
     {
