@@ -275,8 +275,8 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     {
         if (canMove)
         {
-            rotationY += Mathf.Clamp(rotationVector.x, -50, 50) * rotationSpeed * sensitivity * Time.deltaTime;
-            rotationX -= Mathf.Clamp(rotationVector.y, -50, 50) * rotationSpeed * sensitivity * Time.deltaTime;
+            rotationY += Mathf.Clamp(rotationVector.x, -50, 50) * rotationSpeed * sensitivity * 0.025f;
+            rotationX -= Mathf.Clamp(rotationVector.y, -50, 50) * rotationSpeed * sensitivity * 0.025f;
 
             rotationX = Mathf.Clamp(rotationX, -90, 90);
 
