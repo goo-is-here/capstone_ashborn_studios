@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3818583049038527016}
   - component: {fileID: 6648799183419480007}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Chunk2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57,3 +57,6 @@ MonoBehaviour:
   - {fileID: 4375421341906615117, guid: ea610af27e7becd4f98b1c0bbd456bf5, type: 3}
   - {fileID: 733924324999184329, guid: a3f64b4d0efc2e842a88917872542366, type: 3}
   oreLimit: 5
+  seed: 0
+  clutter: []
+  clutterChance: 0

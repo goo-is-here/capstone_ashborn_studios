@@ -41,9 +41,9 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     public characterInventory inventory;
 
     [HideInInspector]
-    public bool isMoving;
+    public bool isWalking;
     [HideInInspector]
-    public bool isRunning;
+    public bool isSprinting;
     [HideInInspector]
     public bool isJumping;
     [HideInInspector]
@@ -211,7 +211,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         //checks if player has stopped
         if(movementVector.x == 0f && movementVector.y == 0f)
         {
-            isMoving = false;
+            isWalking = false;
 
             if (!isPlayingSound)
             {
@@ -237,7 +237,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
                 }
             }
             
-            isMoving = true;
+            isWalking = true;
         }
 
         //checks if nothing is stopping the player from moving such as a menu
@@ -248,17 +248,25 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             Vector3 move = transform.forward * movementVector.y + transform.right * movementVector.x;
 
             //climbing movement here to allow for vertical movement and a lowered movement speed
-            if (climbingObject.climbing && movementVector.y > 0)
+            if (climbingObject.climbing)
             {
+                //basically controls the animation pausing while climbing the walls I fucking hope
+
+                anim.SetFloat("ClimbSpeed", Mathf.Abs(movementVector.y) > 0.01f ? 1f : 0f);
+               
+
                 move *= climbMoveSpeed * Time.deltaTime;
                 characterController.Move(move);
 
-                verticalVelocity = climbForce;
+                verticalVelocity = movementVector.y * climbForce;
                 characterController.Move(Vector3.up * verticalVelocity * Time.deltaTime);
             }
             //normal grounded movement
             else
             {
+                anim.SetFloat("ClimbSpeed", 1f);
+
+
                 move *= movementSpeed * Time.deltaTime;
                 characterController.Move(move);
                 //falling logic
@@ -295,22 +303,32 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         if (characterController.isGrounded && canMove)
         {
             verticalVelocity = jumpForce;
-            isJumping = true;
+            anim.SetTrigger("Jump");
+            //isJumping = true;
         }
     }
 
     //update
     void Update()
     {
-        isJumping = false;
+         //isJumping = false;
 
         if (bar != null)
-            bar.fillAmount = durability / maxDurability;
-        if (Input.GetMouseButton(0) && canMine && canMove)
-        {
-            anim.SetTrigger("UseTool");
+           bar.fillAmount = durability / maxDurability;
+         if (Input.GetMouseButton(0) && canMine && canMove)
+         {
+            isDigging = true;
             StartCoroutine(mineCooldown());
-        }
+         }
+        
+
+        anim.SetBool("IsWalking", isWalking && !climbingObject.climbing);
+        anim.SetBool("IsSprinting", isSprinting && !climbingObject.climbing);
+        anim.SetBool("IsGrounded", characterController.isGrounded);
+        anim.SetBool("IsClimbing", climbingObject.climbing);
+        anim.SetBool("IsDigging", isDigging);
+
+
     }
 
     //late update for movement to assist with camera stuttering
@@ -507,6 +525,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             }
         }
         yield return new WaitForSeconds(mineSpeed / 2);
+        isDigging = false;
         canMine = true;
     }
 

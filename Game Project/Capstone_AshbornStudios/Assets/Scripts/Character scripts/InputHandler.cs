@@ -80,8 +80,10 @@ public class InputHandler : MonoBehaviour
     }
     private void OnJumpPerformed(InputAction.CallbackContext context)
     {
-        if(controller.canMove) controller.Jump();
-
+        if (controller != null && controller.canMove)
+        {
+            controller.Jump();
+        }
     }
     private void OnDigPerformed(InputAction.CallbackContext context)
     {
