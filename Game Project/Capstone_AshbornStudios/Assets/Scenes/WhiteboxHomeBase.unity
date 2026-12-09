@@ -25438,6 +25438,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GemCase
       objectReference: {fileID: 0}
+    - target: {fileID: 4214167340967051208, guid: e05b3852330ec8e4a935d8d26cc73cc1, type: 3}
+      propertyPath: passive
+      value: 
+      objectReference: {fileID: 11400000, guid: 995dd980b01cbc74386ea7d4ad6fb747, type: 2}
     - target: {fileID: 4341298235036660781, guid: e05b3852330ec8e4a935d8d26cc73cc1, type: 3}
       propertyPath: m_Mesh
       value: 

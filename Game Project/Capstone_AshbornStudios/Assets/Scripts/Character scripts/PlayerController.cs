@@ -16,7 +16,8 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     public float jumpForce = 10f;
     public float climbForce = .5f;
     public float Gravity = -30f;
-    public float sensitivity;
+    public float sensitivity = 1f;
+    public float digSpeedMultipleir = 1f;
     
 
     [Header("Tool Stats")]

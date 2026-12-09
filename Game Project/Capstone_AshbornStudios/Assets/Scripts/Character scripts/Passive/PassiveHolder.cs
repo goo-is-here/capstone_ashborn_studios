@@ -3,7 +3,7 @@ using UnityEngine;
 public class PassiveHolder : MonoBehaviour, IInteractable, IDataPersistence
 {
     public GemPassive passive;
-
+    public int id;
     public Material activeMaterial;
     public Material inactiveMaterial;
 

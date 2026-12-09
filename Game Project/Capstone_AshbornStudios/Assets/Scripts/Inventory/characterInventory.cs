@@ -180,6 +180,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
             }
         }
     }
+
     private void dropItem()
     {
         if(selectedSlotNum >= 0 && selectedSlotNum < inventoryItemList.Length)
@@ -194,6 +195,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
             updateDisplayedInventory();
         }
     }
+
     private void displayInventory()
     {
         player.canMove = false;
@@ -217,6 +219,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
         updateSlotNumber();
         updateDisplayedInventory();
     }
+
     private void hideInventory()
     {
         player.canMove = true;
@@ -389,6 +392,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
     //Load data. Read variables from game data into variables here
     public void LoadData(GameData data)
     {
+        //StartCoroutine(DelayedLoadData(data));
         foreach (Item ite in data.inventory)
         {
             for (int i = 0; i < obj.Length; i++)
@@ -399,7 +403,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
                     tempList.Add(newIte);
                 }
             }
-            for(int i = 0; i < furniture.Length; i++)
+            for (int i = 0; i < furniture.Length; i++)
             {
                 if (ite.enu == ItemEnum.FURNITURE)
                 {
@@ -412,6 +416,37 @@ public class characterInventory : MonoBehaviour, IDataPersistence
             }
         }
     }
+
+    private IEnumerator DelayedLoadData(GameData data)
+    {
+        yield return null;
+        yield return null;
+        yield return null;
+
+        foreach (Item ite in data.inventory)
+        {
+            for (int i = 0; i < obj.Length; i++)
+            {
+                if (obj[i].enu == ite.enu)
+                {
+                    Item newIte = new Item(ite.itemName, ite.description, obj[i].icon, ite.count, ite.enu, obj[i].worldPrefab.dropped);
+                    tempList.Add(newIte);
+                }
+            }
+            for (int i = 0; i < furniture.Length; i++)
+            {
+                if (ite.enu == ItemEnum.FURNITURE)
+                {
+                    if (ite.itemName == furniture[i].itemName)
+                    {
+                        Item newFurniture = new Item(ite.itemName, ite.description, furniture[i].icon, 1, ItemEnum.FURNITURE, furniture[i].worldPrefab);
+                        tempList.Add(newFurniture);
+                    }
+                }
+            }
+        }
+    }
+
     public void addFurniture(Item ite)
     {
         print("called");
@@ -442,5 +477,10 @@ public class characterInventory : MonoBehaviour, IDataPersistence
     public void increaseStackSizeAmount(int increaseAmount)
     {
         maxItem += increaseAmount;
+    }
+
+    public void increaseNumInventorySlots(int increaseAmount)
+    {
+        numSlots += increaseAmount;
     }
 }

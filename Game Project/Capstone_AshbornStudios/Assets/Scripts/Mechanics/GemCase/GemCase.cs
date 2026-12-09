@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class GemCase : MonoBehaviour, IDataPersistence
@@ -13,7 +14,7 @@ public class GemCase : MonoBehaviour, IDataPersistence
     {
         for(int i = 0; i < gems.Length; i++)
         {
-            if (data.collectedGems[i] == true)
+            if (data.collectedGems[gems[i].GetComponentInChildren<PassiveHolder>().id] == true)
             {
                 gems[i].SetActive(true);
             }

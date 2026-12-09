@@ -10,6 +10,7 @@ public class GemNotification : MonoBehaviour
     public Image gemIcon;
     public TextMeshProUGUI gemText;
     public Jounal journal;
+    public int id;
 
     //private variables
     private bool isActive;

@@ -1218,6 +1218,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PassiveHolder
   passive: {fileID: 11400000, guid: 51b41385658e82f40a74f4a7311aed51, type: 2}
+  id: 0
   activeMaterial: {fileID: 2100000, guid: 2a3bc7f4af387684eac1a4616132a21d, type: 2}
   inactiveMaterial: {fileID: 2100000, guid: 38db7c670a9bb1a4c91674d130e54d65, type: 2}
 --- !u!114 &1802134457 stripped
@@ -1267,7 +1268,6 @@ MonoBehaviour:
   - {x: 0, y: 2, z: 0}
   - {x: 0, y: 2, z: 0}
   - {x: 0, y: 2, z: 0}
-  emptySlots: []
   biomeOneGems:
   - {fileID: 696500477156163802, guid: b168c014cea43ab49831697c8c112464, type: 3}
   - {fileID: 2543811510062714198, guid: a5febb5a619d25d4b96874f9530d8913, type: 3}
@@ -1330,7 +1330,7 @@ PrefabInstance:
       objectReference: {fileID: 1535210562}
     - target: {fileID: 4341298235036660781, guid: e05b3852330ec8e4a935d8d26cc73cc1, type: 3}
       propertyPath: m_VersionIndex
-      value: 13405
+      value: 13408
       objectReference: {fileID: 0}
     - target: {fileID: 4399937017718869843, guid: e05b3852330ec8e4a935d8d26cc73cc1, type: 3}
       propertyPath: m_Mesh
