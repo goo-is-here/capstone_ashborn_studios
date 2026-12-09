@@ -29,7 +29,7 @@ public class tutorialScript : MonoBehaviour
         {
             rightArrow.SetActive(true);
         }
-        for(int i = 0; i < tutorialInformation.Length)
+        for (int i = 0; i < tutorialInformation.Length; i++)
         {
             if(i == stringToDisplay)
             {
