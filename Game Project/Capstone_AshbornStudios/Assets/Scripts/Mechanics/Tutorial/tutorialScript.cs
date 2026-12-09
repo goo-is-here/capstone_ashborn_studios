@@ -3,7 +3,7 @@ using TMPro;
 public class tutorialScript : MonoBehaviour
 {
     [TextArea]
-    [SerializeField] string[] tutorialInformation;
+    [SerializeField] GameObject[] tutorialInformation;
     [SerializeField] TextMeshProUGUI text;
     public int stringToDisplay;
     [SerializeField] GameObject leftArrow;
@@ -29,7 +29,17 @@ public class tutorialScript : MonoBehaviour
         {
             rightArrow.SetActive(true);
         }
+        for(int i = 0; i < tutorialInformation.Length)
+        {
+            if(i == stringToDisplay)
+            {
+                tutorialInformation[stringToDisplay].SetActive(true);
+            }
+            else
+            {
+                tutorialInformation[stringToDisplay].SetActive(false);
+            }
+        }
         
-        text.text = tutorialInformation[stringToDisplay];
     }
 }
