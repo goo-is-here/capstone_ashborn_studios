@@ -183,7 +183,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
 
     private void dropItem()
     {
-        if(selectedSlotNum >= 0 && selectedSlotNum < inventoryItemList.Length)
+        if(selectedSlotNum >= 0 && selectedSlotNum < inventoryItemList.Length && inventoryItemList[selectedSlotNum] != null && inventoryItemList[selectedSlotNum].enu != ItemEnum.NULL)
         {
             print(player.gameObject);
             Vector3 pos = player.transform.TransformPoint(Vector3.forward * spawnDistance);
