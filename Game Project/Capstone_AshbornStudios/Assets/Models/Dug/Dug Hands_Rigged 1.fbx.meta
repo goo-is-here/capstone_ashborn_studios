@@ -325,7 +325,7 @@ ModelImporter:
       takeName: Hand_Armatures|Digging
       internalID: 7171244118902480397
       firstFrame: 0
-      lastFrame: 30
+      lastFrame: 24.2
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
@@ -584,7 +584,7 @@ ModelImporter:
     armStretch: 0.05
     legStretch: 0.05
     feetSpacing: 0
-    globalScale: 0.19999999
+    globalScale: 20
     rootMotionBoneName: 
     hasTranslationDoF: 0
     hasExtraRoot: 0

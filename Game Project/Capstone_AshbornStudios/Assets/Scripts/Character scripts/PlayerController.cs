@@ -17,7 +17,6 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     public float climbForce = .5f;
     public float Gravity = -30f;
     public float sensitivity = 1f;
-    public float digSpeedMultipleir = 1f;
     
 
     [Header("Tool Stats")]
@@ -28,7 +27,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     public float diggingRange = 5f;
     private float rotationY, rotationX;
     private float verticalVelocity;
-    public float mineSpeed = 1f;
+    public float mineSpeed = 1.06f;
 
     [Header("Foot Object")]
     public climbingTest climbingObject;
