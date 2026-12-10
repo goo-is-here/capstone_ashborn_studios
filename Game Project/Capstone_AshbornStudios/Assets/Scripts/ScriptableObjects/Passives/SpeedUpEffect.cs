@@ -8,12 +8,12 @@ public class SpeedUpEffect : GemPassive
     public override void Initialize(PlayerController playerController)
     {
         base.Initialize(playerController);
-        player.movementSpeed *= moveSpeedMultiplier;
+        player.sprintSpeed *= moveSpeedMultiplier;
     }
 
     public override void Unequip()
     {
-        player.movementSpeed /= moveSpeedMultiplier;
+        player.sprintSpeed /= moveSpeedMultiplier;
         base.Unequip();
     }
 }

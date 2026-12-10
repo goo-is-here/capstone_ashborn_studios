@@ -9,12 +9,13 @@ public class InputHandler : MonoBehaviour
     [Header("Journal Reference")]
     public Jounal journal;
 
-    private InputAction moveAction, lookAction, jumpAction, digAction, journalAction, interactAction, altFireAction;
+    private InputAction moveAction, sprintAction, lookAction, jumpAction, digAction, journalAction, interactAction, altFireAction;
     Vector2 movementVector;
     // Gets the actions to look for
     private void Awake()
     {
         moveAction = InputSystem.actions.FindAction("Move");
+        sprintAction = InputSystem.actions.FindAction("Sprint");
         lookAction = InputSystem.actions.FindAction("Look");
         jumpAction = InputSystem.actions.FindAction("Jump");
         digAction = InputSystem.actions.FindAction("Attack");
@@ -60,6 +61,7 @@ public class InputHandler : MonoBehaviour
     {
         digAction.performed += OnDigPerformed;
         jumpAction.performed += OnJumpPerformed;
+        sprintAction.performed += OnSprintPerformed;
         journalAction.performed += OnOpenJournalPerformed;
         interactAction.performed += OnInteractionPerformed;
         altFireAction.performed += OnAltFirePerformed;
@@ -70,6 +72,7 @@ public class InputHandler : MonoBehaviour
     {
         digAction.performed -= OnDigPerformed;
         jumpAction.performed -= OnJumpPerformed;
+        sprintAction.performed -= OnSprintPerformed;
         journalAction.performed -= OnOpenJournalPerformed;
         interactAction.performed -= OnInteractionPerformed;
         altFireAction.canceled -= OnAltFireCanceled;
@@ -83,6 +86,14 @@ public class InputHandler : MonoBehaviour
         if (controller != null && controller.canMove)
         {
             controller.Jump();
+        }
+    }
+
+    private void OnSprintPerformed(InputAction.CallbackContext context)
+    {
+        if (controller != null && controller.canMove)
+        {
+            controller.Sprint();
         }
     }
     private void OnDigPerformed(InputAction.CallbackContext context)

@@ -10,6 +10,8 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     private CharacterController characterController;
 
     [Header("Movement Variables")]
+    public float walkSpeed = 10f;
+    public float sprintSpeed = 15f;
     public float movementSpeed = 10f;
     public float climbMoveSpeed = 2f;
     public float rotationSpeed = 1f;
@@ -308,6 +310,21 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             verticalVelocity = jumpForce;
             anim.SetTrigger("Jump");
             //isJumping = true;
+        }
+    }
+
+    //sprint function
+    public void Sprint()
+    {
+        if (!isSprinting)
+        {
+            movementSpeed = sprintSpeed;
+            isSprinting = true;
+        }
+        else
+        {
+            movementSpeed = walkSpeed;
+            isSprinting = false;
         }
     }
 

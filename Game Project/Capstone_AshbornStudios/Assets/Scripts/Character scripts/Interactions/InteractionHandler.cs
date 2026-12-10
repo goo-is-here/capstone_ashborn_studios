@@ -25,4 +25,23 @@ public class InteractionHandler : MonoBehaviour
             }
         }
     }
+
+    public void Update()
+    {
+        Ray ray = new Ray(cam.position, cam.forward);
+        if (Physics.Raycast(ray, out RaycastHit hit, interactDistance, interactableLayermask))
+        {
+            if (hit.collider.TryGetComponent(out IInteractable interactable))
+            {
+                if (interactable.CanInteract(this))
+                {
+                    
+                }
+                else
+                {
+
+                }
+            }
+        }
+    }
 }
