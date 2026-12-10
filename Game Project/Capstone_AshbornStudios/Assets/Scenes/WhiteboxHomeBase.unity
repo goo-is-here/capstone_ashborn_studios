@@ -13157,6 +13157,14 @@ PrefabInstance:
       propertyPath: pause
       value: 
       objectReference: {fileID: 579177790}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: numGems
+      value: 16
+      objectReference: {fileID: 0}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: numPages
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 7322509935897552727, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.16688186
@@ -25441,7 +25449,7 @@ PrefabInstance:
     - target: {fileID: 4214167340967051208, guid: e05b3852330ec8e4a935d8d26cc73cc1, type: 3}
       propertyPath: passive
       value: 
-      objectReference: {fileID: 11400000, guid: 995dd980b01cbc74386ea7d4ad6fb747, type: 2}
+      objectReference: {fileID: 11400000, guid: bbc5c29394f94eb42bc5779e479aa286, type: 2}
     - target: {fileID: 4341298235036660781, guid: e05b3852330ec8e4a935d8d26cc73cc1, type: 3}
       propertyPath: m_Mesh
       value: 

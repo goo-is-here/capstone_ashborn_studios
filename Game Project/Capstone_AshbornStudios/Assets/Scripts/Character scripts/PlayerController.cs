@@ -28,6 +28,8 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     private float rotationY, rotationX;
     private float verticalVelocity;
     public float mineSpeed = 1.06f;
+    [HideInInspector]
+    public float mineAnimSpeed = 1f;
 
     [Header("Foot Object")]
     public climbingTest climbingObject;
@@ -78,7 +80,8 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     bool tele = false;
     bool canMine = true;
     public float additionalOreChance = 0f;
-    private Animator anim;
+    [HideInInspector]
+    public Animator anim;
     [SerializeField] GameObject[] clawsLeft;
     [SerializeField] GameObject[] clawsRight;
     public int clawIndex = 0;
