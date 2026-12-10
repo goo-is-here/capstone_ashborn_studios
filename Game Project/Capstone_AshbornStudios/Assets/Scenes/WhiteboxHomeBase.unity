@@ -1593,7 +1593,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 346773822838753874, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2135957009}
   m_SourcePrefab: {fileID: 100100000, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
 --- !u!1001 &98113350
 PrefabInstance:
@@ -18882,6 +18885,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f21e77d3fa95dea4286ccf17b111f689, type: 3}
+--- !u!224 &1601379774 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 5430597398080158896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+  m_PrefabInstance: {fileID: 97206519}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1604272849
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26006,6 +26014,25 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 044360a498d261646a1ca3bdbc10b544, type: 3}
   m_PrefabInstance: {fileID: 1970352720}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2135957006 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 346773822838753874, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+  m_PrefabInstance: {fileID: 97206519}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2135957009
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2135957006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4eba9cec604e1d40b9275baf60c93af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnMineralPopup
+  popupContainer: {fileID: 1601379774}
+  popupPrefab: {fileID: 7939594725345131113, guid: ab866520b171d0c41a52364eb8f5d665, type: 3}
 --- !u!1001 &2137328085
 PrefabInstance:
   m_ObjectHideFlags: 0
