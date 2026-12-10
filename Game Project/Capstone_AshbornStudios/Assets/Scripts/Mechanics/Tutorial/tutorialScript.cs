@@ -2,13 +2,12 @@ using UnityEngine;
 using TMPro;
 public class tutorialScript : MonoBehaviour
 {
-    [TextArea]
     [SerializeField] GameObject[] tutorialInformation;
     [SerializeField] TextMeshProUGUI text;
     public int stringToDisplay;
     [SerializeField] GameObject leftArrow;
     [SerializeField] GameObject rightArrow;
-
+    [SerializeField] GameObject settings;
     // Update is called once per frame
     void Update()
     {
@@ -40,6 +39,9 @@ public class tutorialScript : MonoBehaviour
                 tutorialInformation[stringToDisplay].SetActive(false);
             }
         }
-        
+        if(settings.activeSelf && Input.GetKeyDown(KeyCode.Escape))
+        {
+            gameObject.SetActive(false);
+        }
     }
 }

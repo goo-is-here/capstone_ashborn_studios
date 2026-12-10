@@ -319,7 +319,8 @@ MonoBehaviour:
   - {fileID: 8300000, guid: d3de957d40c5ec94a9090b69d74608d9, type: 3}
   sfxAudioSource: {fileID: 1231395987933563640}
   bagAudioSource: {fileID: 8439455097863685015}
-  pos: {x: 0, y: 0, z: 0}
+  posHub: {x: 0, y: 0, z: 0}
+  posMine: {x: 0, y: 0, z: 0}
   additionalOreChance: 0
   anim: {fileID: 0}
   clawsLeft:
@@ -1898,7 +1899,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 7322509935897552727}
   - {fileID: 6887156794704709927}
   m_Father: {fileID: 2636042543698098537}
   m_LocalEulerAnglesHint: {x: -1.946, y: 0, z: 0}
@@ -2743,8 +2743,12 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 6003821158861696665}
+    m_TransformParent: {fileID: 7650398341849118977}
     m_Modifications:
+    - target: {fileID: 6570210844068470863, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
+      propertyPath: pLight
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 6570210844068470863, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: player
       value: 
@@ -2767,43 +2771,43 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.033185903
+      value: 0.007205919
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.03318589
+      value: 0.0072059142
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.0331859
+      value: 0.0072059156
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.59255505
+      value: 0.00082999264
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.41090217
+      value: 0.15059434
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.7553625
+      value: -0.002127054
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7068671
+      value: 0.64943224
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.018397167
+      value: 0.27971202
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.7070848
+      value: 0.29248276
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.00562289
+      value: 0.6437801
       objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: 01876ac576c37e840a912027ce19c59e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -3274,6 +3278,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3617812316119160781, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8601324337934025325}
+    - targetCorrespondingSourceObject: {fileID: 3617812316119160781, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7322509935897552727}
     - targetCorrespondingSourceObject: {fileID: 7287574174203386274, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3265100630198812911}

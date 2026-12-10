@@ -16,28 +16,46 @@ public class Lantern : MonoBehaviour, IDataPersistence
 
     public float minBrightness = 5f;
     public float maxBrightness = 20f;
-    private Light pLight;
+    public Light pLight;
     private float brightnessRange;
     public bool lanternUnlocked = false;
     private bool gemsArrayInitialized = false;
 
-
+    public MeshRenderer lanternMesh;
+    public float upgradeAmount = 10f;
     public void SaveData(ref GameData data)
     {
         data.lanternUnlocked = lanternUnlocked;
+        data.distanceModifier = detectionDistanceModifier;
     }
 
     public void LoadData(GameData data)
     {
+        
+        detectionDistanceModifier = data.distanceModifier;
+        print(data.lanternUnlocked);
         lanternUnlocked = data.lanternUnlocked;
+        
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        StartCoroutine(DelayedStart());
+        lanternMesh = GetComponent<MeshRenderer>();
+
         pLight = GetComponent<Light>();
-        brightnessRange = maxBrightness - minBrightness; 
+        StartCoroutine(DelayedStart());
+        brightnessRange = maxBrightness - minBrightness;
+        if (lanternUnlocked)
+        {
+            pLight.enabled = true;
+            lanternMesh.enabled = true;
+        }
+        else
+        {
+            pLight.enabled = false;
+            lanternMesh.enabled = false;
+        }
     }
 
     private IEnumerator DelayedStart()
@@ -103,6 +121,20 @@ public class Lantern : MonoBehaviour, IDataPersistence
         }
 
 
+    }
+    public void upgradeLantern()
+    {
+        if (!lanternUnlocked)
+        {
+            lanternUnlocked = true;
+            lanternMesh.enabled = true;
+            pLight.enabled = true;
+
+        }
+        else
+        {
+            detectionDistanceModifier += upgradeAmount;
+        }
     }
 
     public float CalculateDirectionModifier(Vector3 DirectionToTarget, Vector3 forward)

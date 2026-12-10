@@ -35,7 +35,8 @@ public class GameData
     public bool[] spawnedFurniture;
     public Vector3[] spawnedFurniturePosition;
     public int[] spawnedFurnitureRotation;
-    int numFurniture = 2;
+    public int numFurniture = 2;
+    public float distanceModifier = 1f;
     public GameData()
     {
         this.treasureHolder = new List<string>();
