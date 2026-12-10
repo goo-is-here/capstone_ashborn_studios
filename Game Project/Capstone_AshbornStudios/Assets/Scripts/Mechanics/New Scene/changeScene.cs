@@ -14,6 +14,14 @@ public class changeScene : MonoBehaviour
     {
         if(Vector3.Distance(player.transform.position, transform.position) < dist && Input.GetKeyDown(KeyCode.E))
         {
+            if (SceneManager.GetActiveScene().buildIndex == 1)
+            {
+                player.GetComponent<PlayerController>().posHub = player.GetComponent<PlayerController>().desperation.transform.localPosition;
+            }
+            else if (SceneManager.GetActiveScene().buildIndex == 2)
+            {
+                player.GetComponent<PlayerController>().posMine = player.GetComponent<PlayerController>().desperation.transform.localPosition;
+            }
             SceneManager.LoadSceneAsync(index);
         }
     }

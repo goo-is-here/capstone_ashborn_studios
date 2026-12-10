@@ -854,6 +854,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7303797292994939264, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
   m_PrefabInstance: {fileID: 8678092430102807404}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &459514021 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8974037933086530381, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+  m_PrefabInstance: {fileID: 8678092430102807404}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Toggle
 --- !u!1 &513093230
 GameObject:
   m_ObjectHideFlags: 0
@@ -2704,7 +2715,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7956555298906818836, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
   m_PrefabInstance: {fileID: 4218721442534786265}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 4218721442534786268}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 39068c079f3cc1844a42db80f262f4cf, type: 3}
@@ -4220,6 +4231,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1085251757}
     - target: {fileID: 7956555298906818836, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: desperation
+      value: 
+      objectReference: {fileID: 4218721442534786268}
+    - target: {fileID: 7956555298906818836, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
       propertyPath: mineralPopupSpawner
       value: 
       objectReference: {fileID: 8678092430102807407}
@@ -4244,6 +4259,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f94370ac1146c064db7224e874e0b5af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Jounal
+--- !u!1 &4218721442534786268 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 234764343334364607, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+  m_PrefabInstance: {fileID: 4218721442534786265}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8678092430102807404
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5148,6 +5168,10 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 1482415096}
+    - target: {fileID: 6405761471666435349, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: holdToSprintToggle
+      value: 
+      objectReference: {fileID: 459514021}
     - target: {fileID: 6417588967868995168, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: m_IsActive
       value: 0

@@ -44,7 +44,7 @@ public class DirtGeneration : MonoBehaviour
                         int randChance = Random.Range(0, 100);
                         if (randChance > clutterChance)
                         {
-                            oreBits[i, j, k] = oreCheck(newDirt.transform.position);
+                            //oreBits[i, j, k] = oreCheck(newDirt.transform.position);
                         }
                     }
                 }

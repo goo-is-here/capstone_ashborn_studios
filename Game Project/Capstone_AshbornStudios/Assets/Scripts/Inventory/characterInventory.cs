@@ -397,7 +397,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
         {
             for (int i = 0; i < obj.Length; i++)
             {
-                if (obj[i].enu == ite.enu)
+                if (obj[i] != null &&  ite != null && obj[i].enu == ite.enu)
                 {
                     Item newIte = new Item(ite.itemName, ite.description, obj[i].icon, ite.count, ite.enu, obj[i].worldPrefab.dropped);
                     tempList.Add(newIte);

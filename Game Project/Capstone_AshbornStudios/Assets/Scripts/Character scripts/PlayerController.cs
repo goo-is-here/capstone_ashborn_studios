@@ -75,7 +75,8 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     
     enum sceneType { HUB, MINE};
     sceneType thisEnum = sceneType.HUB;
-    public Vector3 pos;
+    public Vector3 posHub;
+    public Vector3 posMine;
     bool canDig = true;
     bool playSound = true;
     bool isPlayingSound = false;
@@ -93,6 +94,8 @@ public class PlayerController : MonoBehaviour, IDataPersistence
 
     [HideInInspector]
     public bool holdToSprint = false;
+
+    public GameObject desperation;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Awake()
@@ -126,18 +129,17 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         //sets the layer mask for diggable blocks
         blocksToDig = LayerMask.GetMask("Diggable");
         cam = GameObject.FindGameObjectWithTag("MainCamera");
-        //sets the scene enum for saving and loading
-        if(SceneManager.GetActiveScene().buildIndex == 1)
-        {
-            this.thisEnum = sceneType.HUB;
-        }
-        else
-        {
-            this.thisEnum = sceneType.MINE;
-        }
         //gets the animator in children
         anim = GetComponentInChildren<Animator>();
         setClaw();
+        if(SceneManager.GetActiveScene().buildIndex == 1 && posHub != Vector3.zero)
+        {
+            desperation.transform.localPosition = posHub;
+        }
+        else if(SceneManager.GetActiveScene().buildIndex == 2 && posMine != Vector3.zero)
+        {
+            desperation.transform.localPosition = posMine;
+        }
     }
     //gets the durability
     public int GetUsesLeft()
@@ -150,17 +152,16 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     {
         if (SceneManager.GetActiveScene().buildIndex == 1)
         {
-            pos = data.hubPosition;
+            posHub = data.hubPosition;
         }
         else if (SceneManager.GetActiveScene().buildIndex == 2)
         {
-            pos = data.minePosition;
+            posMine = data.minePosition;
         }
 
         damageVal = data.damageVal;
         durability = data.durability;
         maxDurability = data.maxDurability;
-        StartCoroutine(ApplyLoadedPosition());
         clawIndex = data.clawIndex;
     }
     void setClaw()
@@ -195,15 +196,16 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             data.damageVal = this.damageVal;
             data.durability = this.durability;
             data.maxDurability = this.maxDurability;
-            if (thisEnum == sceneType.HUB)
+            if (SceneManager.GetActiveScene().buildIndex == 1)
             {
-                data.hubPosition = pos;
+                data.hubPosition = posHub;
             }
-            else if (thisEnum == sceneType.MINE)
+            else if (SceneManager.GetActiveScene().buildIndex == 2)
             {
-                data.minePosition = pos;
+                data.minePosition = posMine;
             }
             data.clawIndex = clawIndex;
+            print("locations");
         }
         
     }
@@ -357,7 +359,14 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     //late update for movement to assist with camera stuttering
     private void LateUpdate()
     {
-        pos = transform.localPosition;
+        if (SceneManager.GetActiveScene().buildIndex == 1)
+        {
+            posHub = transform.localPosition;
+        }
+        else if (SceneManager.GetActiveScene().buildIndex == 2 && posMine != Vector3.zero)
+        {
+            posMine = transform.localPosition;
+        }
     }
 
     //dig function
@@ -440,9 +449,9 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     }
     //helps with loaded position when saving
     //TODO find a better way to do this
-    IEnumerator ApplyLoadedPosition()
+    /*IEnumerator ApplyLoadedPosition()
     {
-            canMove = false;
+            *//*canMove = false;
 
             characterController.enabled = false;
 
@@ -458,9 +467,9 @@ public class PlayerController : MonoBehaviour, IDataPersistence
 
             yield return null;
 
-            canMove = true;
+            canMove = true;*//*
         
-    }
+    }*/
     
     private Mesh mesh;
     private Vector3[] vertices;
