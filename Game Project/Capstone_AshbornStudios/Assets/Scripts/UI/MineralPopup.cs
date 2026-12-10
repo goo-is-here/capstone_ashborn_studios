@@ -8,13 +8,10 @@ public class MineralPopup : MonoBehaviour
     public Image icon;
     public float duration = 5.0f;
 
-    public void SpawnPopup(string itemName, Sprite newIcon, int numCollected)
+    public void SpawnPopup(string itemName, int numCollected)
     {
         itemText.text = $"+{numCollected} {itemName}";
-        if(icon != null)
-        {
-            icon.sprite = newIcon;
-        }
+       
 
         Destroy(gameObject, duration);
     }

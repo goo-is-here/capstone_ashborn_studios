@@ -420,11 +420,11 @@ public class PlayerController : MonoBehaviour, IDataPersistence
 
         if (triggeredDoubleChance)
         {
-            mineralPopupSpawner.DisplayCollectible(ite.itemName, ite.icon, 2);
+            mineralPopupSpawner.DisplayCollectible(ite.itemName, 2);
         }
         else
         {
-            mineralPopupSpawner.DisplayCollectible(ite.itemName, ite.icon, 1);
+            mineralPopupSpawner.DisplayCollectible(ite.itemName, 1);
         }
     }
     //a set wait time for functions, default time is 5 seconds
