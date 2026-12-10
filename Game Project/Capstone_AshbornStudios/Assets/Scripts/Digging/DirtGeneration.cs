@@ -67,7 +67,6 @@ public class DirtGeneration : MonoBehaviour
                 }
             }
         }
-
     }
     void addClutter(int x, int y, int z, Vector3 pos)
     {
