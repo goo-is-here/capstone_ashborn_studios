@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8aec078cb514b5499aded49c0c1845c, type: 3}
+  m_Name: NickelBlockObject
+  m_EditorClassIdentifier: Assembly-CSharp::BlockObject
+  mat: {fileID: 2100000, guid: 4a8e99e212e375240850dbd5a9cbe2ce, type: 2}
+  particles: {fileID: 0}
+  dropped: {fileID: 1719339078856219517, guid: f8d324acbcc0b4042a5f53dc60222fdb, type: 3}
+  blockHealth: 0
+  minDamage: 0
+  type: 10
+  breaking: {fileID: 0}
+  broke: {fileID: 0}

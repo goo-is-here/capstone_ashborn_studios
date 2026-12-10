@@ -9,7 +9,8 @@ public class BlockObject : ScriptableObject
     public GameObject dropped;
     public float blockHealth;
     public float minDamage;
-    public blockType type;
+    //public blockType type; Had to dash this one out because the rest of the Types weren't showing up in the Block Object
+    public ItemEnum type;
     public AudioClip breaking;
     public AudioClip broke;
 }

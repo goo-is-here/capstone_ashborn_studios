@@ -21,6 +21,7 @@ TagManager:
   - Ground
   - GemNotification
   - FurnitureManager
+  - Temp
   layers:
   - Default
   - TransparentFX
