@@ -91,6 +91,9 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     [Header("Lantern Reference")]
     public Lantern lantern;
 
+    [HideInInspector]
+    public bool holdToSprint = false;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Awake()
     {

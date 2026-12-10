@@ -18,6 +18,7 @@ public class Settings : MonoBehaviour
     public TMP_InputField FOVText;
     public Slider SensitivitySlider;
     public TMP_InputField SensitivtyText;
+    public Toggle holdToSprintToggle;
 
     [Header("Other Refrences")]
     public AudioMixer mixer;
@@ -41,6 +42,7 @@ public class Settings : MonoBehaviour
         FOVText.onSubmit.AddListener(AdjustFOV);
         SensitivitySlider.onValueChanged.AddListener(AdjustSensitivty);
         SensitivtyText.onSubmit.AddListener(AdjustSensitivty);
+        holdToSprintToggle.onValueChanged.AddListener(ToggleSprintChange);
 
         LoadSettings();
     }
@@ -77,6 +79,20 @@ public class Settings : MonoBehaviour
         }
         SensitivitySlider.value = sensitivity;
         SensitivtyText.text = System.MathF.Round(sensitivity, 1).ToString();
+
+        int toggleValue = PlayerPrefs.GetInt("ToggleToSprint");
+        bool toggleBool;
+        if(toggleValue == 1)
+        {
+            toggleBool = false;
+        }
+        else
+        {
+            toggleBool = true;
+        }
+
+        ToggleSprintChange(toggleBool);
+        holdToSprintToggle.isOn = toggleBool;
     }
 
     void BuildResolutionDropdown()
@@ -236,5 +252,15 @@ public class Settings : MonoBehaviour
         SensitivitySlider.SetValueWithoutNotify(result);
 
         PlayerPrefs.SetFloat("Sensetivity", result);
+    }
+
+    public void ToggleSprintChange(bool newValue)
+    {
+
+        player.holdToSprint = !newValue;
+        int storedValue;
+        if (newValue == false) storedValue = 1;
+        else storedValue = 2;
+        PlayerPrefs.SetInt("ToggleToSprint", storedValue);
     }
 }

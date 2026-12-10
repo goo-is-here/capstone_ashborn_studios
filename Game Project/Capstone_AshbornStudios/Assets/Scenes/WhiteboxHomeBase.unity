@@ -1242,6 +1242,10 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 760452707295452167, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: m_FontData.m_Font
+      value: 
+      objectReference: {fileID: 12800000, guid: ba527519c2d7951438a4630adb0445d3, type: 3}
     - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: placeItem
       value: 
@@ -1297,6 +1301,10 @@ PrefabInstance:
     - target: {fileID: 1184497762098137474, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2049562019934253899, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2266458902995162412, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1502,6 +1510,18 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 1955343377}
+    - target: {fileID: 6405761471666435349, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: holdToSprintToggle
+      value: 
+      objectReference: {fileID: 2033203033}
+    - target: {fileID: 6894870870357246033, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: m_FontData.m_Font
+      value: 
+      objectReference: {fileID: 12800000, guid: ba527519c2d7951438a4630adb0445d3, type: 3}
+    - target: {fileID: 7303797292994939264, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7471792056044800471, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -13165,6 +13185,74 @@ PrefabInstance:
       propertyPath: numPages
       value: 9
       objectReference: {fileID: 0}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: gemThumbnails.Array.size
+      value: 16
+      objectReference: {fileID: 0}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 143cd0b5e2add1e4e8f15e37ffc6e526, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 690e424c870b7ec47b5dee7a9464e9dd, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[2]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 4d86ee0db26d2b945814cbc1b3b5c0e0, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[3]'
+      value: 
+      objectReference: {fileID: 21300000, guid: c305cffa2d0199346a6410a518a234ea, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[4]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 19b40d1d48b18db468c765ee80be0eaf, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[5]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 021721b40e3277b41a8fc8c14d3595f8, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[6]'
+      value: 
+      objectReference: {fileID: 21300000, guid: f28417b90122b684ea6aef92974b1e97, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[7]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 931ddd5d7b9cfc84aba918f60952af19, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[8]'
+      value: 
+      objectReference: {fileID: 21300000, guid: e980bb660f7ba894a8d64c9a5cfedc78, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[9]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 57b116100601e9743bd2dbd6dc295272, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[10]'
+      value: 
+      objectReference: {fileID: 21300000, guid: a4820cd25a8111247995da7e6b52bbdb, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[11]'
+      value: 
+      objectReference: {fileID: 21300000, guid: f5623f958e7d6a74087c532bb3e09a4f, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[12]'
+      value: 
+      objectReference: {fileID: 21300000, guid: ecd42bc7f4efe4d45bd11dd7de0c7fa6, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[13]'
+      value: 
+      objectReference: {fileID: 21300000, guid: c070a8d03513e07489e7218f3cceb18f, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[14]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 98f629877221bc341bc9bc7cb899806a, type: 3}
+    - target: {fileID: 6309798316046351945, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'gemThumbnails.Array.data[15]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 85deb7269bdebfa4da24ae5ba193992e, type: 3}
     - target: {fileID: 7322509935897552727, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.16688186
@@ -24441,6 +24529,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1079728692854663773, guid: 27085dcb22e2aa34a81eff2d49a2ea5a, type: 3}
   m_PrefabInstance: {fileID: 2032615995}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2033203033 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8974037933086530381, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+  m_PrefabInstance: {fileID: 97206519}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Toggle
 --- !u!1001 &2039571230
 PrefabInstance:
   m_ObjectHideFlags: 0

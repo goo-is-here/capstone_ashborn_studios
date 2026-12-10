@@ -62,6 +62,7 @@ public class InputHandler : MonoBehaviour
         digAction.performed += OnDigPerformed;
         jumpAction.performed += OnJumpPerformed;
         sprintAction.performed += OnSprintPerformed;
+        sprintAction.canceled += OnSprintCancelled;
         journalAction.performed += OnOpenJournalPerformed;
         interactAction.performed += OnInteractionPerformed;
         altFireAction.performed += OnAltFirePerformed;
@@ -96,6 +97,16 @@ public class InputHandler : MonoBehaviour
             controller.Sprint();
         }
     }
+
+    private void OnSprintCancelled(InputAction.CallbackContext context)
+    {
+        if(!controller.holdToSprint) return;
+        if (controller != null && controller.canMove && controller.isSprinting)
+        {
+            controller.Sprint();
+        }
+    }
+
     private void OnDigPerformed(InputAction.CallbackContext context)
     {
         if(controller.canMove) controller.Dig();

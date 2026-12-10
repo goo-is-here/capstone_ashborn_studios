@@ -58,7 +58,6 @@ public class SpawnGems : MonoBehaviour, IDataPersistence
         spawnNewGems(1);
         spawnNewGems(2);
         spawnNewGems(3);
-        int index = 0;
 
         for(int i = 0; i < gemReferences.GetLength(0); i++)
         {
