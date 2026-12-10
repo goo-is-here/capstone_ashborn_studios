@@ -3,18 +3,19 @@ using UnityEngine;
 public class ChunkGeneration : MonoBehaviour, IDataPersistence
 {
     PlayerController cont;
-    [SerializeField] int height;
-    [SerializeField] int width;
+    public int height;
+    public int width;
     [SerializeField] GameObject chunkPrefab;
     [SerializeField] GameObject chunkPrefabTwo;
     [SerializeField] int biomeTrans1; 
-    GameObject[,,] chunks;
+    public GameObject[,,] chunks;
     bool[,,] generatedChunks;
     int[,,] chunkData;
     [SerializeField] float renderDistance;
     [SerializeField] float noise;
     [SerializeField] float heightThreshold;
     [SerializeField] float chunkSize;
+    public breakHolder holder;
     int seedValue;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
@@ -55,7 +56,6 @@ public class ChunkGeneration : MonoBehaviour, IDataPersistence
         }
         cont.canMove = true;
     }
-    
     public void LoadData(GameData data)
     {
         if (data == null || data.chunkArray == null)
@@ -91,42 +91,46 @@ public class ChunkGeneration : MonoBehaviour, IDataPersistence
 
     public void SaveData(ref GameData data)
     {
+        /*Debug.Log("Chunks array null: " + (chunks == null));
         if (data == null || data.chunkArray == null)
             return;
-
         data.chunkArray.Clear();
         data.seed = seedValue;
+        Debug.Log("Chunks array null2: " + (chunks == null));
         for (int x = 0; x < width; x++)
         {
             for (int y = 0; y < height; y++)
             {
                 for (int z = 0; z < width; z++)
                 {
-                    if (chunks[x, y, z] == null)
-                        continue;
-
-                    DirtGeneration dirt = chunks[x, y, z].GetComponent<DirtGeneration>();
-                    
-                    if (dirt == null)
-                        continue;
-                    bool[] breakData = dirt.chunkBreak;
-                    bool changed = false;
-                    for (int i = 0; i < breakData.Length; i++)
+                    if (chunks[x, y, z] != null)
                     {
-                        if (breakData[i])
+                        DirtGeneration dirt = chunks[x, y, z].GetComponent<DirtGeneration>();
+
+                        if (dirt != null)
                         {
-                            changed = true;
+                            bool[] breakData = dirt.chunkBreak;
+                            bool changed = false;
+                            for (int i = 0; i < breakData.Length; i++)
+                            {
+
+                                if (breakData[i])
+                                {
+                                    changed = true;
+                                }
+                            }
+                            if (changed)
+                            {
+                                chunkData newData = new chunkData(dirt.chunkBreak, x, y, z);
+
+                                data.chunkArray.Add(newData);
+                            }
                         }
                     }
-                    if (changed)
-                    {
-                        chunkData newData = new chunkData(dirt.chunkBreak, x, y, z);
-
-                        data.chunkArray.Add(newData);
-                    }
+                    
                 }
             }
-        }
+        }*/
     }
     // Update is called once per frame
     void Update()

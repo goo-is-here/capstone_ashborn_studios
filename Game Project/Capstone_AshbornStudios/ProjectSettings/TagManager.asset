@@ -22,6 +22,7 @@ TagManager:
   - GemNotification
   - FurnitureManager
   - Temp
+  - DirtGen
   layers:
   - Default
   - TransparentFX

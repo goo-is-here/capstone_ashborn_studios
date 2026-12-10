@@ -1,13 +1,25 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-public class changeScene : MonoBehaviour
+using System.Collections;
+public class  changeScene : MonoBehaviour
 {
     public float dist = 2f;
     public int index = 1;
     GameObject player;
+    ChunkGeneration generator;
+    DirtGeneration dirt;
+    public DataPersistenceManager manager;
+    int xThis;
+    int yThis;
+    int zThis;
     private void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player");
+        GameObject temp = GameObject.FindGameObjectWithTag("DirtGen");
+        if(temp != null)
+        {
+            generator = temp.GetComponent<ChunkGeneration>();
+        }
     }
     // Update is called once per frame
     void Update()
@@ -21,8 +33,22 @@ public class changeScene : MonoBehaviour
             else if (SceneManager.GetActiveScene().buildIndex == 2)
             {
                 player.GetComponent<PlayerController>().posMine = player.GetComponent<PlayerController>().desperation.transform.localPosition;
+               
             }
-            SceneManager.LoadSceneAsync(index);
+            StartCoroutine(waitLoad());
         }
+    }
+    public void saveScene(ref GameData data)
+    {
+        print("saving");
+        chunkData newData = new chunkData(dirt.chunkBreak, xThis, yThis, zThis);
+
+        data.chunkArray.Add(newData);
+    }
+    IEnumerator waitLoad()
+    {
+        DataPersistenceManager.instance.SaveGame();
+        yield return new WaitForSeconds(2.5f);
+        SceneManager.LoadScene(index);
     }
 }
