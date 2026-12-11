@@ -23,7 +23,8 @@ public class characterInventory : MonoBehaviour, IDataPersistence
     public FurnitureObject[] furniture;
     [SerializeField] placeObject placeItem;
     public GameObject furnitureToDestroy = null;
-
+    public AudioClip select;
+    public AudioSource source;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

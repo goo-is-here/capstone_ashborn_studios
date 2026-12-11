@@ -4161,13 +4161,36 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7287574174203386274, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5122564101357623936}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4447680692987950228}
   m_SourcePrefab: {fileID: 100100000, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
 --- !u!4 &4412414901906290542 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7287574174203386274, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
   m_PrefabInstance: {fileID: 6349690508259339980}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &6115826935772386205 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
+  m_PrefabInstance: {fileID: 6349690508259339980}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4447680692987950228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6115826935772386205}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15ff2a0578cf2c344af014b2883078cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::jumpingForJoy
+  jump: {fileID: 8300000, guid: aa0ac698946d0484b93dcd2cbc3b225d, type: 3}
+  land: {fileID: 8300000, guid: 4f5b157d31f2f5a4bafc51ff06d9706a, type: 3}
+  source: {fileID: 1231395987933563640}
 --- !u!4 &6887156794704709927 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}

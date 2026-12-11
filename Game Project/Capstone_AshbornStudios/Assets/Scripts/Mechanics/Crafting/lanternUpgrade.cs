@@ -11,7 +11,11 @@ public class lanternUpgrade : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        moleText = store.moleText;
+        if(store != null)
+        {
+
+            moleText = store.moleText;
+        }
     }
     public void lanternUnlockAction()
     {

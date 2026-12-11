@@ -48,7 +48,7 @@ public class  changeScene : MonoBehaviour
     IEnumerator waitLoad()
     {
         DataPersistenceManager.instance.SaveGame();
-        yield return new WaitForSeconds(2.5f);
+        yield return new WaitForSeconds(0.5f);
         SceneManager.LoadScene(index);
     }
 }

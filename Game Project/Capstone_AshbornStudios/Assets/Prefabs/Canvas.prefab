@@ -269,7 +269,7 @@ MonoBehaviour:
   settingsMenu: {fileID: 8366255446133173368}
   tutorialObject: {fileID: 7303797292994939264}
   stuckbag: {fileID: 0}
-  select: {fileID: 8300000, guid: 234173962492c1949a5827f7608265e7, type: 3}
+  select: {fileID: 8300000, guid: e2e6cbbc016506d4d960d9989589b868, type: 3}
   source: {fileID: 3673632456009516411}
 --- !u!1 &390707163740882181
 GameObject:
@@ -2208,7 +2208,7 @@ MonoBehaviour:
   isLeft: 1
   tut: {fileID: 9091539031448776294}
   source: {fileID: 803505951798443794}
-  select: {fileID: 8300000, guid: 234173962492c1949a5827f7608265e7, type: 3}
+  select: {fileID: 8300000, guid: e2e6cbbc016506d4d960d9989589b868, type: 3}
 --- !u!1 &3468371939618869459
 GameObject:
   m_ObjectHideFlags: 0
@@ -5315,7 +5315,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   tut: {fileID: 7303797292994939264}
   source: {fileID: 803505951798443794}
-  select: {fileID: 8300000, guid: 234173962492c1949a5827f7608265e7, type: 3}
+  select: {fileID: 8300000, guid: e2e6cbbc016506d4d960d9989589b868, type: 3}
 --- !u!1 &6761075526332470913
 GameObject:
   m_ObjectHideFlags: 0
@@ -6572,7 +6572,7 @@ MonoBehaviour:
   isLeft: 0
   tut: {fileID: 9091539031448776294}
   source: {fileID: 803505951798443794}
-  select: {fileID: 8300000, guid: 234173962492c1949a5827f7608265e7, type: 3}
+  select: {fileID: 8300000, guid: e2e6cbbc016506d4d960d9989589b868, type: 3}
 --- !u!1 &9122731204734706182
 GameObject:
   m_ObjectHideFlags: 0

@@ -31,12 +31,15 @@ public class pauseMenu : MonoBehaviour, IDataPersistence
         cont = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerController>();
         stuckPos = cont.transform.position;
         pause = GameObject.FindGameObjectWithTag("Pause");
+        settingsMenu.SetActive(true);
         pause.SetActive(false);
         crafting.SetActive(false);
         if (seenTutorial)
         {
             tutorialObject.SetActive(false);
         }
+        settingsMenu.GetComponent<Canvas>().enabled = false;
+        settingsMenu.GetComponent<GraphicRaycaster>().enabled = false;
     }
 
     // Update is called once per frame
@@ -119,11 +122,7 @@ public class pauseMenu : MonoBehaviour, IDataPersistence
         }
         elementToFade.SetAlpha(endValue);
         StartCoroutine(LerpFunction(0, 3));
-        Vector3 holder = cont.transform.position;
         cont.transform.position = stuckPos;
-        stuckbag.SetActive(true);
-        stuckbag.transform.position = holder;
-        stuckbag.GetComponent<pickUpBag>().addItems();
     }
     IEnumerator LerpFunction(float endValue, float duration)
     {
@@ -142,6 +141,7 @@ public class pauseMenu : MonoBehaviour, IDataPersistence
 
     public void OpenSettignsMenu()
     {
+        print("fuck");
         settingsMenu.GetComponent<Canvas>().enabled = true;
         settingsMenu.GetComponent<GraphicRaycaster>().enabled = true;
 
