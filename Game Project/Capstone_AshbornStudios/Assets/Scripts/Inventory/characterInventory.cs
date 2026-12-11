@@ -104,6 +104,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
     {
         if (Input.GetKeyDown(KeyCode.Alpha1))
         {
+            source.PlayOneShot(select);
             inventorySlotArray[0].GetComponent<InventorySlot>().selectedSlot.SetActive(!inventorySlotArray[0].GetComponent<InventorySlot>().selectedSlot.activeSelf);
             inventorySlotArray[1].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
             inventorySlotArray[2].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
@@ -117,6 +118,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
         }
         else if (Input.GetKeyDown(KeyCode.Alpha2))
         {
+            source.PlayOneShot(select);
             inventorySlotArray[1].GetComponent<InventorySlot>().selectedSlot.SetActive(!inventorySlotArray[1].GetComponent<InventorySlot>().selectedSlot.activeSelf);
             inventorySlotArray[0].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
             inventorySlotArray[2].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
@@ -130,6 +132,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
         }
         else if (Input.GetKeyDown(KeyCode.Alpha3))
         {
+            source.PlayOneShot(select);
             inventorySlotArray[2].GetComponent<InventorySlot>().selectedSlot.SetActive(!inventorySlotArray[2].GetComponent<InventorySlot>().selectedSlot.activeSelf);
             inventorySlotArray[1].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
             inventorySlotArray[0].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
@@ -143,6 +146,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
         }
         else if (Input.GetKeyDown(KeyCode.Alpha4))
         {
+            source.PlayOneShot(select);
             inventorySlotArray[3].GetComponent<InventorySlot>().selectedSlot.SetActive(!inventorySlotArray[3].GetComponent<InventorySlot>().selectedSlot.activeSelf);
             inventorySlotArray[1].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
             inventorySlotArray[2].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
@@ -156,6 +160,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
         }
         else if (Input.GetKeyDown(KeyCode.Alpha5))
         {
+            source.PlayOneShot(select);
             inventorySlotArray[4].GetComponent<InventorySlot>().selectedSlot.SetActive(!inventorySlotArray[4].GetComponent<InventorySlot>().selectedSlot.activeSelf);
             inventorySlotArray[1].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
             inventorySlotArray[2].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
@@ -169,6 +174,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
         }
         else if (Input.GetKeyDown(KeyCode.Alpha6))
         {
+            source.PlayOneShot(select);
             inventorySlotArray[5].GetComponent<InventorySlot>().selectedSlot.SetActive(!inventorySlotArray[5].GetComponent<InventorySlot>().selectedSlot.activeSelf);
             inventorySlotArray[1].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
             inventorySlotArray[2].GetComponent<InventorySlot>().selectedSlot.SetActive(false);
