@@ -38,8 +38,6 @@ public class changeMat : MonoBehaviour
     }
     private void OnTriggerEnter(Collider other)
     {
-        print(other.tag);
-        print(other.name);
         if (other.CompareTag("Dirt"))
         {
             print("this");
