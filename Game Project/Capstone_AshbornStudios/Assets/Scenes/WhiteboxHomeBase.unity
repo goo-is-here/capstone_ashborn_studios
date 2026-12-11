@@ -1781,12 +1781,24 @@ PrefabInstance:
       objectReference: {fileID: 646591591}
     - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: objectsToUnlock.Array.size
-      value: 3
+      value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'objectsToUnlock.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: e92027e1e1ea5a34ea00f51b1e1c5601, type: 2}
     - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: 'objectsToUnlock.Array.data[2]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 11400000, guid: bff110b78a008c84798748d3c9a9b831, type: 2}
+    - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'objectsToUnlock.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 49558bed01728c944879c35a4dbd8a6c, type: 2}
+    - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'objectsToUnlock.Array.data[4]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 5b9eb452b244ecf4b8f1336245016373, type: 2}
     - target: {fileID: 8795431723012423640, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: journal
       value: 
