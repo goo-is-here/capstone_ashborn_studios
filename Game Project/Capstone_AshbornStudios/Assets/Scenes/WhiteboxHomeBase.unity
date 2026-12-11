@@ -1780,9 +1780,13 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 646591591}
     - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: objectsToUnlock.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: 'objectsToUnlock.Array.data[2]'
       value: 
-      objectReference: {fileID: 1773583830}
+      objectReference: {fileID: 0}
     - target: {fileID: 8795431723012423640, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: journal
       value: 
@@ -21208,11 +21212,6 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2996963196494765636, guid: 03fba2d3413ddfc4e932b426a4508046, type: 3}
   m_PrefabInstance: {fileID: 1771227419}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1773583830 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 037ac13acc6f08b4a92ad51d5b08b451, type: 3}
-  m_PrefabInstance: {fileID: 995459577}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1773583831 stripped
 Transform:

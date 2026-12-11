@@ -1787,9 +1787,10 @@ MonoBehaviour:
   toolUpgrades:
   - {fileID: 11400000, guid: c2b332789483cda4c9bac1cb057524aa, type: 2}
   objectsToUnlock:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 11400000, guid: 30e5183f1d63e134da3e7ed481f617de, type: 2}
+  - {fileID: 11400000, guid: 1e8422d0414eade44882725d030d8543, type: 2}
+  - {fileID: 11400000, guid: 7b3399cad6364e94a8ff42d786490eb9, type: 2}
+  - {fileID: 11400000, guid: eee3d889cfeb4a144a49684843f17d61, type: 2}
   objectsToUnlockRecipe:
   - {fileID: 11400000, guid: dfa15ba6953a90d43b4f8ed0e66d35d4, type: 2}
   - {fileID: 11400000, guid: faacd62a7e33fd14990e30c7d0381238, type: 2}
