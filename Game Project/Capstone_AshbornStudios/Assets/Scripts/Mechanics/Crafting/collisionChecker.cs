@@ -22,12 +22,26 @@ public class collisionChecker : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(canPlace && Input.GetKeyDown(KeyCode.Return) && !placed)
+        if (placed)
+            return;
+
+        // Cancel furniture placement
+        if (Input.GetKeyDown(KeyCode.Q))
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        // Confirm furniture placement
+        if (canPlace && Input.GetKeyDown(KeyCode.Return))
         {
             placed = true;
+
             rend.material = standardMaterial;
             col.isTrigger = false;
+
             furnitureManager.receivePosition(transform.position);
+
             invent.furnitureToDestroy = null;
             invent.removeCurrentFurniture();
         }
