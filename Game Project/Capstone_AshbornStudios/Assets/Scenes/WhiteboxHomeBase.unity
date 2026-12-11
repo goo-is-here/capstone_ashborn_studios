@@ -3898,6 +3898,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   dist: 2
   index: 2
+  manager: {fileID: 0}
 --- !u!1001 &307334252
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7744,6 +7745,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1291249253}
     m_Modifications:
+    - target: {fileID: 6570210844068470863, guid: b730110e3d346614fbd7a1f1507202bc, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: b730110e3d346614fbd7a1f1507202bc, type: 3}
       propertyPath: m_LocalPosition.x
       value: -15.936
@@ -13944,6 +13949,10 @@ PrefabInstance:
       propertyPath: sensitivity
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7956555298906818836, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: mineralPopupSpawner
+      value: 
+      objectReference: {fileID: 2135957009}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24461,6 +24470,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1291249253}
     m_Modifications:
+    - target: {fileID: 6570210844068470863, guid: b730110e3d346614fbd7a1f1507202bc, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: b730110e3d346614fbd7a1f1507202bc, type: 3}
       propertyPath: m_LocalPosition.x
       value: -21.622
@@ -28844,6 +28857,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1291249253}
     m_Modifications:
+    - target: {fileID: 6570210844068470863, guid: b730110e3d346614fbd7a1f1507202bc, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8338528555955262944, guid: b730110e3d346614fbd7a1f1507202bc, type: 3}
       propertyPath: m_LocalPosition.x
       value: -40.783
