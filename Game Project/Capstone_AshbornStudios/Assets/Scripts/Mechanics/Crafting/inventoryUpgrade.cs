@@ -8,28 +8,52 @@ public class inventoryUpgrade : MonoBehaviour
     characterInventory player;
     GameObject[] slots;
     TextMeshProUGUI moleText;
+    [Header("Inventory Preview")]
+    [SerializeField] Image nextInventoryImage;
+    [SerializeField] Sprite[] inventoryTierSprites;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         moleText = store.moleText;
         player = GameObject.FindGameObjectWithTag("Inventory").GetComponent<characterInventory>();
+
+        updateInventoryPreview();
+    }
+    public void updateInventoryPreview()
+    {
+        if (store.currentInventory + 1 < inventoryTierSprites.Length)
+        {
+            nextInventoryImage.sprite = inventoryTierSprites[store.currentInventory + 1];
+            nextInventoryImage.gameObject.SetActive(true);
+        }
+        else
+        {
+            nextInventoryImage.gameObject.SetActive(false);
+        }
     }
 
     // Update is called once per frame
     public void inventoryUpgradeAction()
     {
-        
+
         if (store.currentInventory < store.inventoryUpgrade.Count)
         {
             store.removeItems(store.inventoryUpgrade[store.currentInventory]);
+
             player.numSlots += store.inventoryUpgrade[store.currentInventory].slotsToAdd;
+
             hideRecipe();
+
+            store.currentInventory++;
+
+            updateInventoryPreview();
+
             store.clearText();
-            showRecipe();
             store.buyItem();
+
+            showRecipe();
         }
-        store.currentInventory++;
     }
     public void showRecipe()
     {

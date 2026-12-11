@@ -36,7 +36,8 @@ public class lanternUpgrade : MonoBehaviour
     public void lanternUnlockAction()
     {
 
-        if (store.currentLantern < store.lanternUpgrade.Count)
+        if (store.currentLantern < store.lanternUpgrade.Count &&
+         store.validateInventory(store.lanternUpgrade[store.currentLantern]))
         {
             store.removeItems(store.lanternUpgrade[store.currentLantern]);
 
@@ -53,6 +54,10 @@ public class lanternUpgrade : MonoBehaviour
             store.buyItem();
 
             showRecipe();
+        }
+        else
+        {
+            store.invalidAction();
         }
     }
     GameObject[] slots;

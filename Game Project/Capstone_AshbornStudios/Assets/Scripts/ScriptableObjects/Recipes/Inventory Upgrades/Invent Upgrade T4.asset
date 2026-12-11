@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 258b444cd877a234ca6296c9a479c3e8, type: 3}
+  m_Name: Invent Upgrade T4
+  m_EditorClassIdentifier: Assembly-CSharp::Recipe
+  recipe:
+  - icon: {fileID: 21300000, guid: 6279112fd8e7a6f4489d6ca1e6568309, type: 3}
+    enu: 5
+    Name: 
+    count: 25
+  madeName: 
+  moleComment: Increase your inventory size by 4 slots!
+  icon: {fileID: 21300000, guid: a4a5dd4bcee4c1c48b5ed238aadf7e7f, type: 3}
+  objectToShow: 0
+  rangeIncrease: 0
+  slotsToAdd: 4
+  itemEnum: 0

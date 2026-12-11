@@ -22,6 +22,7 @@ public class storeScript : MonoBehaviour, IDataPersistence
     [SerializeField] GameObject toolHolder;
     [SerializeField] GameObject objectHolder;
     [SerializeField] GameObject inventoryHolder;
+    [SerializeField] GameObject lanternHolder;
     public GameObject recipeIngredient;
     public Camera storeCamera;
     public TextMeshProUGUI moleText;
@@ -68,6 +69,17 @@ public class storeScript : MonoBehaviour, IDataPersistence
         else
         {
             inventoryHolder.GetComponent<Button>().interactable = false;
+        }
+
+        if (currentLantern >= 0 &&
+    currentLantern < lanternUpgrade.Count &&
+    validateInventory(lanternUpgrade[currentLantern]))
+        {
+            lanternHolder.GetComponent<Button>().interactable = true;
+        }
+        else
+        {
+            lanternHolder.GetComponent<Button>().interactable = false;
         }
     }
     public void invalidAction()
@@ -130,7 +142,7 @@ public class storeScript : MonoBehaviour, IDataPersistence
         }
         recipeHolder.transform.position = targetPosition;
     }
-    bool validateInventory(Recipe recipe)
+    public bool validateInventory(Recipe recipe)
     {
         if (recipe == null || recipe.recipe == null)
             return false;

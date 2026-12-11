@@ -6,10 +6,28 @@ public class objectUpgrade : MonoBehaviour
 {
     [SerializeField] storeScript store;
     TextMeshProUGUI moleText;
+    [Header("Furniture Preview")]
+    [SerializeField] Image nextObjectImage;
+    [SerializeField] Sprite[] furnitureSprites;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         moleText = store.moleText;
+        updateObjectPreview();
+    }
+
+    public void updateObjectPreview()
+    {
+        if (store.currentObject < furnitureSprites.Length &&
+            store.currentObject < store.objectsToUnlock.Count)
+        {
+            nextObjectImage.sprite = furnitureSprites[store.currentObject];
+            nextObjectImage.gameObject.SetActive(true);
+        }
+        else
+        {
+            nextObjectImage.gameObject.SetActive(false);
+        }
     }
     public void objectUnlockAction()
     {
@@ -17,13 +35,20 @@ public class objectUpgrade : MonoBehaviour
         if (store.currentObject < store.objectsToUnlock.Count)
         {
             store.removeItems(store.objectsToUnlockRecipe[store.currentObject]);
+
             store.addItem();
+
             hideRecipe();
-            showRecipe();
+
+            store.currentObject++;
+
+            updateObjectPreview();
+
             store.clearText();
             store.buyItem();
+
+            showRecipe();
         }
-        store.currentObject++;
     }
     GameObject[] slots;
     public void showRecipe()

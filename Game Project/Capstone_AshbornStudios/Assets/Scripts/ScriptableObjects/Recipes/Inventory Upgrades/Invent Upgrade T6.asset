@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 258b444cd877a234ca6296c9a479c3e8, type: 3}
+  m_Name: Invent Upgrade T6
+  m_EditorClassIdentifier: Assembly-CSharp::Recipe
+  recipe:
+  - icon: {fileID: 21300000, guid: ebf3bc353737c7448bc0bc8b43202499, type: 3}
+    enu: 16
+    Name: 
+    count: 35
+  madeName: 
+  moleComment: Put the whole world in your pockets! Increase your inventory size
+    by 4 slots!
+  icon: {fileID: 21300000, guid: a75e7dba8b28eef4986b9b347414d91d, type: 3}
+  objectToShow: 0
+  rangeIncrease: 0
+  slotsToAdd: 4
+  itemEnum: 0
