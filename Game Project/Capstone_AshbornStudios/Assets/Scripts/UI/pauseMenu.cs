@@ -42,25 +42,27 @@ public class pauseMenu : MonoBehaviour, IDataPersistence
     // Update is called once per frame
     void Update()
     {
+        if (pause.activeSelf || tutorialObject.activeSelf)
+        {
+            cont.canMove = false;
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+        }
+        else
+        {
+            cont.canMove = true;
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+        }
         if (Input.GetKeyDown(KeyCode.Escape) && crafting != null && !crafting.activeSelf && !journal.GetComponent<Canvas>().enabled)
         {
             print("press");
-            cont.canMove = !cont.canMove;
+            
             pause.SetActive(!pause.activeSelf);
             if (settingsMenu.GetComponent<Canvas>().enabled)
             {
                 settingsMenu.GetComponent<Canvas>().enabled = false;
                 settingsMenu.GetComponent<GraphicRaycaster>().enabled = false;
-            }
-            if (cont.canMove)
-            {
-                Cursor.lockState = CursorLockMode.Locked;
-                Cursor.visible = false;
-            }
-            else
-            {
-                Cursor.lockState = CursorLockMode.None;
-                Cursor.visible = true;
             }
             if(SceneManager.GetActiveScene().buildIndex == 2)
             {
@@ -70,6 +72,11 @@ public class pauseMenu : MonoBehaviour, IDataPersistence
             {
                 stuck.SetActive(false);
             }
+            if (tutorialObject.activeSelf)
+            {
+                tutorialObject.SetActive(false);
+            }
+
         }
         if (!seenTutorial)
         {

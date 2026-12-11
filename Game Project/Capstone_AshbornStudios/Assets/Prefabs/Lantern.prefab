@@ -231,4 +231,7 @@ MonoBehaviour:
   defaultBrightness: 0.5
   minBrightness: 5
   maxBrightness: 20
+  pLight: {fileID: 2746825101955358445}
   lanternUnlocked: 1
+  lanternMesh: {fileID: 0}
+  upgradeAmount: 10

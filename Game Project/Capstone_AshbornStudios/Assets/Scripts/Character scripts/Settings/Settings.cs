@@ -43,8 +43,8 @@ public class Settings : MonoBehaviour
         SensitivitySlider.onValueChanged.AddListener(AdjustSensitivty);
         SensitivtyText.onSubmit.AddListener(AdjustSensitivty);
         holdToSprintToggle.onValueChanged.AddListener(ToggleSprintChange);
-
         LoadSettings();
+        gameObject.SetActive(false);
     }
 
     void LoadSettings()
