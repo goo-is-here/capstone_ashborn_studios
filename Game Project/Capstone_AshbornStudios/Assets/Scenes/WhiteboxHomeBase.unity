@@ -1780,13 +1780,29 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 646591591}
     - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: toolUpgrades.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: lanternUpgrade.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: objectsToUnlock.Array.size
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'toolUpgrades.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: c2b332789483cda4c9bac1cb057524aa, type: 2}
+    - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'toolUpgrades.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: c2b332789483cda4c9bac1cb057524aa, type: 2}
+    - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: 'objectsToUnlock.Array.data[1]'
       value: 
-      objectReference: {fileID: 11400000, guid: e92027e1e1ea5a34ea00f51b1e1c5601, type: 2}
+      objectReference: {fileID: 11400000, guid: b8385243034901b4485d44125bd87fc7, type: 2}
     - target: {fileID: 8766147971767374896, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: 'objectsToUnlock.Array.data[2]'
       value: 

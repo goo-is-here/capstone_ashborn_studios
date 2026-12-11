@@ -10,15 +10,17 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 258b444cd877a234ca6296c9a479c3e8, type: 3}
-  m_Name: testEasyObject
+  m_Name: ClawUpgrade
   m_EditorClassIdentifier: Assembly-CSharp::Recipe
   recipe:
-  - enu: 11
-    Name: Moss
-    count: 10
-  madeName: Moss Soup
-  description: Moss soup to fill your belly
-  icon: {fileID: 21300000, guid: 1f42c4376ec7f0048aa08711aedbfc70, type: 3}
-  makeCount: 1
-  worldPrefab: {fileID: 8274722980629589059, guid: afe9d68c8f1b786459ac203ff1f32af3, type: 3}
-  itemEnum: 16
+  - icon: {fileID: 21300000, guid: 5996d01015b0a1440a8c2c389c0cf13a, type: 3}
+    enu: 4
+    Name: Lemstone
+    count: 20
+  madeName: Tool Upgrade
+  moleComment: This will increase your digging range by 1 meter
+  icon: {fileID: 21300000, guid: 7003770f0defbf246a7f53c48a14d428, type: 3}
+  objectToShow: 0
+  rangeIncrease: 1
+  slotsToAdd: 0
+  itemEnum: 0
