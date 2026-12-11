@@ -49,18 +49,14 @@ MonoBehaviour:
   dirtSize: 0
   chunkBreak: 
   rarityTiers:
-  - 90
-  - 85
-  - 85
+  - 60
+  - 30
+  - 10
   objectToSpawn:
-  - {fileID: 5580466884739795233, guid: d32cd01629769014e9141e51b2ef0760, type: 3}
-  - {fileID: 6573522551506473397, guid: a63e5038837ac834d9bca4907c46eaaf, type: 3}
-  - {fileID: 733924324999184329, guid: a3f64b4d0efc2e842a88917872542366, type: 3}
-  oreLimit: 15
+  - {fileID: 6678475498797050075, guid: 522c6b96c89bd3042b844b501cbcb066, type: 3}
+  - {fileID: 3572145423924349795, guid: a31120af2a69a99478a0d9d9265eacd7, type: 3}
+  - {fileID: 4655985682403542722, guid: 9e6168855d42224428362dec4d34ded8, type: 3}
+  oreLimit: 30
   seed: 0
-  clutter:
-  - {fileID: 11400000, guid: 6e38f053869156a4d81feae2aa90fb9d, type: 2}
-  - {fileID: 11400000, guid: 552e292ff14b4dd40be719dbe58fff02, type: 2}
-  - {fileID: 11400000, guid: efb8cc61fec06104890df7b8453acde0, type: 2}
-  - {fileID: 11400000, guid: 126c5e560e7405a49989b0f96e69753c, type: 2}
-  clutterChance: 95
+  clutter: []
+  clutterChance: 30

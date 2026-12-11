@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6138358857640197261}
   - component: {fileID: 1427399712755337658}
   - component: {fileID: 8422953432241438144}
+  - component: {fileID: -8868300339896393009}
   m_Layer: 0
   m_Name: Crystal Cavern Block
   m_TagString: Untagged
@@ -112,3 +113,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &-8868300339896393009
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5344454036537655586}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776eef54450896446b3aed800ae1d19f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::dirt
+  x: 0
+  y: 0
+  z: 0
+  open: 1
+  standMat: {fileID: 0}
+  hitMat: {fileID: 2100000, guid: 14b85f2eacb159b4a86828b1b51f1597, type: 2}

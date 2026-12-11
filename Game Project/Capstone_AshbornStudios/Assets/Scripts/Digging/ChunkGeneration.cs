@@ -7,7 +7,11 @@ public class ChunkGeneration : MonoBehaviour, IDataPersistence
     public int width;
     [SerializeField] GameObject chunkPrefab;
     [SerializeField] GameObject chunkPrefabTwo;
-    [SerializeField] int biomeTrans1; 
+    [SerializeField] GameObject chunkPrefabThree;
+    [SerializeField] GameObject chunkPrefabFour;
+    [SerializeField] GameObject chunkPrefabFive;
+    [SerializeField] GameObject chunkPrefabSix;
+    [SerializeField] int[] biomeTrans1; 
     public GameObject[,,] chunks;
     bool[,,] generatedChunks;
     int[,,] chunkData;
@@ -32,13 +36,29 @@ public class ChunkGeneration : MonoBehaviour, IDataPersistence
                 for (int z = 0; z < width; z++)
                 {
                     GameObject newChunk;
-                    if(y <= biomeTrans1)
+                    if(y <= biomeTrans1[0])
                     {
                         newChunk = Instantiate(chunkPrefab, new Vector3(transform.position.x + (x * chunkSize), transform.position.y - (y * chunkSize), transform.position.z + (z * chunkSize)), transform.rotation, transform);
                     }
-                    else
+                    else if (y <= biomeTrans1[1])
                     {
                         newChunk = Instantiate(chunkPrefabTwo, new Vector3(transform.position.x + (x * chunkSize), transform.position.y - (y * chunkSize), transform.position.z + (z * chunkSize)), transform.rotation, transform);
+                    }
+                    else if (y <= biomeTrans1[2])
+                    {
+                        newChunk = Instantiate(chunkPrefabThree, new Vector3(transform.position.x + (x * chunkSize), transform.position.y - (y * chunkSize), transform.position.z + (z * chunkSize)), transform.rotation, transform);
+                    }
+                    else if (y <= biomeTrans1[3])
+                    {
+                        newChunk = Instantiate(chunkPrefabFour, new Vector3(transform.position.x + (x * chunkSize), transform.position.y - (y * chunkSize), transform.position.z + (z * chunkSize)), transform.rotation, transform);
+                    }
+                    else if (y <= biomeTrans1[4])
+                    {
+                        newChunk = Instantiate(chunkPrefabFive, new Vector3(transform.position.x + (x * chunkSize), transform.position.y - (y * chunkSize), transform.position.z + (z * chunkSize)), transform.rotation, transform);
+                    }
+                    else
+                    {
+                        newChunk = Instantiate(chunkPrefabSix, new Vector3(transform.position.x + (x * chunkSize), transform.position.y - (y * chunkSize), transform.position.z + (z * chunkSize)), transform.rotation, transform);
                     }
                     chunks[x, y, z] = newChunk;
                     if (Vector3.Distance(newChunk.transform.position, cont.transform.position) > renderDistance)
