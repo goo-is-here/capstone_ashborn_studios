@@ -1539,6 +1539,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4486364761645190652, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4930841584012884365, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4987686741348656174, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -1637,6 +1645,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5903481086444870199, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6131305003461899626, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6146633515073589938, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
@@ -1775,6 +1787,10 @@ PrefabInstance:
       propertyPath: journal
       value: 
       objectReference: {fileID: 1915439418}
+    - target: {fileID: 8808288763257567390, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4375,10 +4391,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 7893195239258670757, guid: a63e5038837ac834d9bca4907c46eaaf, type: 3}
-      propertyPath: count
-      value: 10
-      objectReference: {fileID: 0}
     - target: {fileID: -8142087001717075772, guid: 522c6b96c89bd3042b844b501cbcb066, type: 3}
       propertyPath: m_IsTrigger
       value: 1
@@ -4426,6 +4438,10 @@ PrefabInstance:
     - target: {fileID: 6678475498797050075, guid: 522c6b96c89bd3042b844b501cbcb066, type: 3}
       propertyPath: m_Name
       value: Coal
+      objectReference: {fileID: 0}
+    - target: {fileID: 7893195239258670757, guid: a63e5038837ac834d9bca4907c46eaaf, type: 3}
+      propertyPath: count
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -25569,10 +25585,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: -8007934190874476620, guid: ea610af27e7becd4f98b1c0bbd456bf5, type: 3}
-      propertyPath: count
-      value: 10
-      objectReference: {fileID: 0}
     - target: {fileID: 2400876383628410513, guid: 140ad8cd7a1f88b47a5ac3a19516d9d9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 29.086172
@@ -25616,6 +25628,10 @@ PrefabInstance:
     - target: {fileID: 3033861497118516267, guid: 140ad8cd7a1f88b47a5ac3a19516d9d9, type: 3}
       propertyPath: m_Name
       value: Iron
+      objectReference: {fileID: 0}
+    - target: {fileID: -8007934190874476620, guid: ea610af27e7becd4f98b1c0bbd456bf5, type: 3}
+      propertyPath: count
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
