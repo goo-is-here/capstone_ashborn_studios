@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3114339136666029666}
   - component: {fileID: 926806630543375016}
   - component: {fileID: -8125690924406387340}
+  - component: {fileID: -3459464381415427941}
   m_Layer: 0
   m_Name: Nickel
   m_TagString: Untagged
@@ -109,3 +110,24 @@ MonoBehaviour:
   count: 1
   enu: 10
   worldPrefab: {fileID: 11400000, guid: 2ca4238eed325a0478b9535cdbe1bb00, type: 2}
+--- !u!135 &-3459464381415427941
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1719339078856219517}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}

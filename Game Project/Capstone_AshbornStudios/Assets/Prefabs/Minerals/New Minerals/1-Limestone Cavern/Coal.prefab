@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6938566176323534276}
   - component: {fileID: 5165147621171202318}
   - component: {fileID: 8903058532845498541}
-  - component: {fileID: -8142087001717075772}
+  - component: {fileID: -7960724357832184821}
   m_Layer: 0
   m_Name: Coal
   m_TagString: Untagged
@@ -110,8 +110,8 @@ MonoBehaviour:
   count: 1
   enu: 1
   worldPrefab: {fileID: 11400000, guid: ed92089cfde5a864ca849772391dec8a, type: 2}
---- !u!64 &-8142087001717075772
-MeshCollider:
+--- !u!135 &-7960724357832184821
+SphereCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -128,7 +128,6 @@ MeshCollider:
   m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 8506915385024834134, guid: 427b7df984ebc954a8aba5c7a2e99a41, type: 3}
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}

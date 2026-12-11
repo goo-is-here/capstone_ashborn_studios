@@ -1,5 +1,7 @@
 using UnityEngine;
 using System.Collections;
+using TMPro;
+using UnityEditor.ShaderGraph.Serialization;
 
 public class molePopUp : MonoBehaviour
 {
@@ -17,10 +19,18 @@ public class molePopUp : MonoBehaviour
     public GameObject playerCamera;
     public float timeToWaitBeforeGoingDown = 0.5f;
 
+    AudioSource audioSource;
+    public AudioClip digUpSound;
+    public AudioClip digDownSound;
+
     private Animator animator;
+
+    public TextMeshProUGUI interactionTextBox;
+    bool alreadyDisabled;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        audioSource = GetComponent<AudioSource>();
         lowerPosition = transform.position;
         positionToMoveTo = new Vector3(transform.position.x, transform.position.y + raiseHeight, transform.position.z);
         player = GameObject.FindGameObjectWithTag("Player");
@@ -31,6 +41,18 @@ public class molePopUp : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(Vector3.Distance(transform.position, player.transform.position) < distanceToMole && cont.canMove)
+        {
+            interactionTextBox.text = "Press E to Interact";
+            interactionTextBox.enabled = true;
+            alreadyDisabled = false;
+        }
+        else if (!alreadyDisabled)
+        {
+            alreadyDisabled = true;
+            interactionTextBox.enabled = false;
+        }
+
         //opens and closes the store
         if (Input.GetKeyDown(KeyCode.E) && Vector3.Distance(transform.position, player.transform.position) < distanceToMole)
         {

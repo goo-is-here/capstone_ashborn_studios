@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8969316091000558557}
   - component: {fileID: 6601606624099985175}
   - component: {fileID: 4050724429416323976}
-  - component: {fileID: -8962498032609268029}
+  - component: {fileID: 3216186306906168273}
   m_Layer: 0
   m_Name: Copper
   m_TagString: Untagged
@@ -110,8 +110,8 @@ MonoBehaviour:
   count: 1
   enu: 2
   worldPrefab: {fileID: 11400000, guid: c2ffb2de95d85ef459e0cab6bf18bf6c, type: 2}
---- !u!64 &-8962498032609268029
-MeshCollider:
+--- !u!135 &3216186306906168273
+SphereCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -128,7 +128,6 @@ MeshCollider:
   m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 2930184177208560141, guid: 554f546b6c7936c44b36fdb46d1eb4ba, type: 3}
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}

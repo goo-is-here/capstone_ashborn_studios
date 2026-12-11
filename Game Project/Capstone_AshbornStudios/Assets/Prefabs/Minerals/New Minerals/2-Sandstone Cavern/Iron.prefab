@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1656897833279992116}
   - component: {fileID: 3538294960511272446}
   - component: {fileID: 5298797023588097088}
+  - component: {fileID: -134064995931984150}
   m_Layer: 0
   m_Name: Iron
   m_TagString: Untagged
@@ -109,3 +110,24 @@ MonoBehaviour:
   count: 1
   enu: 3
   worldPrefab: {fileID: 11400000, guid: 48c3a7ddf36c01a4485ad2caded04e52, type: 2}
+--- !u!135 &-134064995931984150
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3033861497118516267}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}

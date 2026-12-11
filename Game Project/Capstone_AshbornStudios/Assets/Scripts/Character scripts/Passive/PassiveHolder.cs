@@ -10,6 +10,9 @@ public class PassiveHolder : MonoBehaviour, IInteractable, IDataPersistence
 
     public bool CanInteract(InteractionHandler interactor) => true;
 
+    public string activeInteractionText = "Press E to Equip";
+    public string inactiveInteractioNText = "Press E to Unequip";
+    string currentInteractionText = "Press E to Equip";
 
     public void Interact(InteractionHandler interactor)
     {
@@ -24,6 +27,11 @@ public class PassiveHolder : MonoBehaviour, IInteractable, IDataPersistence
         {
             SetActiveMat();
         }
+    }
+
+    public string GetInteractionText(InteractionHandler interactor)
+    {
+        return currentInteractionText;
     }
 
     public void SaveData(ref GameData data)
@@ -42,11 +50,13 @@ public class PassiveHolder : MonoBehaviour, IInteractable, IDataPersistence
     private void SetInactiveMat()
     {
         GetComponent<Renderer>().material = inactiveMaterial;
+        currentInteractionText = inactiveInteractioNText;
     }
 
     private void SetActiveMat()
     {
         GetComponent<Renderer>().material = activeMaterial;
+        currentInteractionText = activeInteractionText;
     }
 
 }

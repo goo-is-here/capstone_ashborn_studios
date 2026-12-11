@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6095679619195639468}
   - component: {fileID: 8321740722888663654}
   - component: {fileID: 243181291314796133}
+  - component: {fileID: -9017153573833533311}
   m_Layer: 0
   m_Name: Calcium
   m_TagString: Untagged
@@ -109,3 +110,24 @@ MonoBehaviour:
   count: 1
   enu: 9
   worldPrefab: {fileID: 11400000, guid: e9647145e8ffa844b9d89011c0cfbdb7, type: 2}
+--- !u!135 &-9017153573833533311
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7528962396757541811}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}

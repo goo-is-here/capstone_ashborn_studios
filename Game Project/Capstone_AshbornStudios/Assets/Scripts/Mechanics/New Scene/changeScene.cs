@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
+using TMPro;
 public class  changeScene : MonoBehaviour
 {
     public float dist = 2f;
@@ -12,6 +13,11 @@ public class  changeScene : MonoBehaviour
     int xThis;
     int yThis;
     int zThis;
+    public string interactionText;
+    public TextMeshProUGUI interactionTextBox;
+
+    bool alreadyDisabled = false;
+
     private void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player");
@@ -24,7 +30,18 @@ public class  changeScene : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(Vector3.Distance(player.transform.position, transform.position) < dist && Input.GetKeyDown(KeyCode.E))
+        if (Vector3.Distance(player.transform.position, transform.position) < dist)
+        {
+            interactionTextBox.text = interactionText;
+            interactionTextBox.enabled = true;
+            alreadyDisabled = false;
+        }
+        else if (!alreadyDisabled)
+        {
+            alreadyDisabled = true;
+            interactionTextBox.enabled = false;
+        }
+        if (Vector3.Distance(player.transform.position, transform.position) < dist && Input.GetKeyDown(KeyCode.E))
         {
             if (SceneManager.GetActiveScene().buildIndex == 1)
             {
