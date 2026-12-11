@@ -35,9 +35,10 @@ public class GameData
     public bool[] spawnedFurniture;
     public Vector3[] spawnedFurniturePosition;
     public int[] spawnedFurnitureRotation;
-    public int numFurniture = 2;
+    public int numFurniture = 5;
     public float distanceModifier = 1f;
     public int lantern;
+    public int numSlots;
     public GameData()
     {
         this.treasureHolder = new List<string>();
@@ -68,8 +69,9 @@ public class GameData
         this.tutorial = false;
         this.clawIndex = 0;
         this.seed = 0;
-        this.spawnedFurniture = new bool[numFurniture];
-        this.spawnedFurniturePosition = new Vector3[numFurniture];
-        this.spawnedFurnitureRotation = new int[numFurniture];
+        this.spawnedFurniture = new bool[5];
+        this.spawnedFurniturePosition = new Vector3[5];
+        this.spawnedFurnitureRotation = new int[5];
+        this.numSlots = 12;
     }
 }

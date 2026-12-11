@@ -2206,7 +2206,7 @@ MonoBehaviour:
   hotBarSlots: 6
   numSlots: 12
   numSlotsPerRow: 6
-  spawnDistance: 5
+  spawnDistance: 10
   throwSpeed: 2
   slotPrefab: {fileID: 6478262260705558053, guid: 75a8f019e92000d4084599af9a79f498, type: 3}
   hotBarSlotParent: {fileID: 7724796452878400673}

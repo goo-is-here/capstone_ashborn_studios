@@ -6557,7 +6557,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::furnitureManager
   furnitureObjects:
   - {fileID: 11400000, guid: 30e5183f1d63e134da3e7ed481f617de, type: 2}
-  - {fileID: 11400000, guid: 7b3399cad6364e94a8ff42d786490eb9, type: 2}
+  - {fileID: 11400000, guid: c373585948b502445882294d75efc9b4, type: 2}
+  - {fileID: 11400000, guid: bff110b78a008c84798748d3c9a9b831, type: 2}
+  - {fileID: 11400000, guid: 49558bed01728c944879c35a4dbd8a6c, type: 2}
+  - {fileID: 11400000, guid: 5b9eb452b244ecf4b8f1336245016373, type: 2}
 --- !u!4 &452222858
 Transform:
   m_ObjectHideFlags: 0
