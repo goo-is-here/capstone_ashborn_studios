@@ -10,14 +10,30 @@ public class furnitureManager : MonoBehaviour, IDataPersistence
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        invent = GameObject.FindGameObjectWithTag("Inventory").GetComponent<characterInventory>();
-        for(int i = 0; i < furnitureObjects.Length; i++)
+        GameObject inventoryObject = GameObject.FindGameObjectWithTag("Inventory");
+
+        if (inventoryObject == null)
+        {
+            Debug.LogError("FurnitureManager: Could not find Inventory object!");
+            return;
+        }
+
+        invent = inventoryObject.GetComponent<characterInventory>();
+
+        if (invent == null)
+        {
+            Debug.LogError("FurnitureManager: characterInventory component missing!");
+            return;
+        }
+
+        for (int i = 0; i < furnitureObjects.Length; i++)
         {
             if (spawned[i])
             {
                 GameObject obj = Instantiate(furnitureObjects[i].worldPrefab);
                 obj.transform.position = position[i];
-                for(int j = 0; j < rotation[i]; j++)
+
+                for (int j = 0; j < rotation[i]; j++)
                 {
                     obj.transform.Rotate(new Vector3(0, 0, 90));
                 }
