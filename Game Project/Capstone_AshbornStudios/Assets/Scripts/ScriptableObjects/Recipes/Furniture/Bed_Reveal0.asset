@@ -10,21 +10,25 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 258b444cd877a234ca6296c9a479c3e8, type: 3}
-  m_Name: ObjectReveal3
+  m_Name: Bed_Reveal0
   m_EditorClassIdentifier: Assembly-CSharp::Recipe
   recipe:
+  - icon: {fileID: 21300000, guid: 36bd5b3f17b5bd548bb2c853e0c9265a, type: 3}
+    enu: 4
+    Name: Lemstone
+    count: 10
   - icon: {fileID: 21300000, guid: 9af2f49c2b0fe834b92204373e62cdac, type: 3}
     enu: 2
     Name: Copper
-    count: 32
-  - icon: {fileID: 21300000, guid: 32962a87414ccca4eb3398ea749d61a0, type: 3}
-    enu: 3
-    Name: Iron
     count: 15
-  madeName: 'Object Upgrade 3 '
-  moleComment: Let's add some more light with a fireplace
-  icon: {fileID: 21300000, guid: 0c4a06b4ee06a2b4ab1b85075857b797, type: 3}
-  objectToShow: 3
+  - icon: {fileID: 21300000, guid: 9459ee2a6b9d38b4394e0eae894a4e64, type: 3}
+    enu: 1
+    Name: Coal
+    count: 10
+  madeName: 
+  moleComment: How about adding a nice warm bed to get cozy?
+  icon: {fileID: 21300000, guid: 12fad4c046b856c4db8a5e0e43351e35, type: 3}
+  objectToShow: 1
   rangeIncrease: 0
   slotsToAdd: 0
-  itemEnum: 15
+  itemEnum: 6

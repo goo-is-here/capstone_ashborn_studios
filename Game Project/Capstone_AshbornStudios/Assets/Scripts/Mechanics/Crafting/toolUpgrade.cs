@@ -38,7 +38,7 @@ public class toolUpgrade : MonoBehaviour
         if (store.currentTool < store.toolUpgrades.Count)
         {
             StartCoroutine(talkingMole(store.toolUpgrades[store.currentTool].moleComment));
-            slots = new GameObject[store.inventoryUpgrade[store.currentInventory].recipe.Length];
+            slots = new GameObject[store.toolUpgrades[store.currentTool].recipe.Length];
             for (int i = 0; i < store.toolUpgrades[store.currentTool].recipe.Length; i++)
             {
                 print(store.toolUpgrades[store.currentTool].recipe.Length);
