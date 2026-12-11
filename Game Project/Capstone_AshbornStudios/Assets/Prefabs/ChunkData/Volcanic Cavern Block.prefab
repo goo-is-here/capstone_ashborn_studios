@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: -6114583411178045612}
   m_Layer: 0
   m_Name: Volcanic Cavern Block
-  m_TagString: Untagged
+  m_TagString: Dirt
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -130,4 +130,5 @@ MonoBehaviour:
   z: 0
   open: 1
   standMat: {fileID: 0}
-  hitMat: {fileID: 2100000, guid: 14b85f2eacb159b4a86828b1b51f1597, type: 2}
+  hitMat: {fileID: 2100000, guid: efdf66d1d55036d46a19ea4278ac5a76, type: 2}
+  stand: {r: 0, g: 0, b: 0, a: 0}
