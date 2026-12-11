@@ -10741,6 +10741,10 @@ PrefabInstance:
       value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: placeItem
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: throwSpeed
       value: 200
       objectReference: {fileID: 0}
@@ -10832,6 +10836,26 @@ PrefabInstance:
       propertyPath: 'obj.Array.data[17]'
       value: 
       objectReference: {fileID: -1918790247756729933, guid: 6f1c8a583643d6042b8324caf40f4238, type: 3}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: furniture.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'furniture.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: c373585948b502445882294d75efc9b4, type: 2}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'furniture.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: bff110b78a008c84798748d3c9a9b831, type: 2}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'furniture.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 49558bed01728c944879c35a4dbd8a6c, type: 2}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'furniture.Array.data[4]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 5b9eb452b244ecf4b8f1336245016373, type: 2}
     - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: inventorySlotParent.Array.size
       value: 3
@@ -11359,6 +11383,10 @@ PrefabInstance:
     - target: {fileID: 4987686741348656174, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5006533937497303638, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5089659211525240840, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: m_AnchorMax.y
