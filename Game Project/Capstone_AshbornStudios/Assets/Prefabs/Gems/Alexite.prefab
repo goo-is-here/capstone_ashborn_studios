@@ -130,7 +130,7 @@ MonoBehaviour:
   audioClip: {fileID: 8300000, guid: c27a11cd0fdcba748b4e63bdddaa9cad, type: 3}
   icon: {fileID: 21300000, guid: f5623f958e7d6a74087c532bb3e09a4f, type: 3}
   gemNotification: {fileID: 0}
-  gemName: 
+  gemName: Alexite
   gemID: 11
   collected: 0
 --- !u!82 &7295649672192183310

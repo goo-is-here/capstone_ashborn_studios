@@ -1387,8 +1387,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f94370ac1146c064db7224e874e0b5af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Jounal
-  numPages: 4
-  numGems: 9
+  numPages: 9
+  numGems: 16
   leftPage: {fileID: 4711493313250548560}
   rightPage: {fileID: 2880170031331253528}
   leftImage: {fileID: 2326312695173783844}
@@ -1404,15 +1404,22 @@ MonoBehaviour:
   rightButton: {fileID: 6289225100217004041}
   playerController: {fileID: 7956555298906818836}
   gemThumbnails:
-  - {fileID: 21300000, guid: 931ddd5d7b9cfc84aba918f60952af19, type: 3}
-  - {fileID: 21300000, guid: f5623f958e7d6a74087c532bb3e09a4f, type: 3}
+  - {fileID: 21300000, guid: 143cd0b5e2add1e4e8f15e37ffc6e526, type: 3}
+  - {fileID: 21300000, guid: 690e424c870b7ec47b5dee7a9464e9dd, type: 3}
+  - {fileID: 21300000, guid: 4d86ee0db26d2b945814cbc1b3b5c0e0, type: 3}
+  - {fileID: 21300000, guid: c305cffa2d0199346a6410a518a234ea, type: 3}
   - {fileID: 21300000, guid: 19b40d1d48b18db468c765ee80be0eaf, type: 3}
+  - {fileID: 21300000, guid: 021721b40e3277b41a8fc8c14d3595f8, type: 3}
   - {fileID: 21300000, guid: f28417b90122b684ea6aef92974b1e97, type: 3}
-  - {fileID: 21300000, guid: 57b116100601e9743bd2dbd6dc295272, type: 3}
+  - {fileID: 21300000, guid: 931ddd5d7b9cfc84aba918f60952af19, type: 3}
   - {fileID: 21300000, guid: e980bb660f7ba894a8d64c9a5cfedc78, type: 3}
+  - {fileID: 21300000, guid: 57b116100601e9743bd2dbd6dc295272, type: 3}
+  - {fileID: 21300000, guid: a4820cd25a8111247995da7e6b52bbdb, type: 3}
   - {fileID: 21300000, guid: f5623f958e7d6a74087c532bb3e09a4f, type: 3}
-  - {fileID: 21300000, guid: f5623f958e7d6a74087c532bb3e09a4f, type: 3}
-  - {fileID: 21300000, guid: f5623f958e7d6a74087c532bb3e09a4f, type: 3}
+  - {fileID: 21300000, guid: ecd42bc7f4efe4d45bd11dd7de0c7fa6, type: 3}
+  - {fileID: 21300000, guid: c070a8d03513e07489e7218f3cceb18f, type: 3}
+  - {fileID: 21300000, guid: 98f629877221bc341bc9bc7cb899806a, type: 3}
+  - {fileID: 21300000, guid: 85deb7269bdebfa4da24ae5ba193992e, type: 3}
   pause: {fileID: 0}
   isOpen: 0
 --- !u!1 &4019239125229406920

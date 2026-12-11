@@ -28,7 +28,7 @@ public class Jounal : MonoBehaviour
 
     public GameObject pause;
     //private variables
-    int currentPage = 0;
+    public int currentPage = 0;
     [HideInInspector]
     public bool isOpen = false;
     private Canvas canvas;
@@ -47,6 +47,8 @@ public class Jounal : MonoBehaviour
         {
             currentPage = pageToOpen;
         }
+
+
 
         canvas.enabled = true;
         isOpen = true;
@@ -86,7 +88,8 @@ public class Jounal : MonoBehaviour
     {
         
         int gemIndex = (currentPage * 2) + 1;
-        if (GemManager.collectedGems[gemIndex - 1])
+        print(journalDatabase.getGemID(gemIndex));
+        if (GemManager.collectedGems[journalDatabase.getGemID(gemIndex)])
         {
             leftPage.SetActive(true);
             leftGemNameText.text = journalDatabase.getGemName(gemIndex);
@@ -101,7 +104,7 @@ public class Jounal : MonoBehaviour
         gemIndex += 1;
         if(!(gemIndex > numGems))
         {
-            if (GemManager.collectedGems[gemIndex - 1])
+            if (GemManager.collectedGems[journalDatabase.getGemID(gemIndex)])
             {
                 rightPage.SetActive(true);
                 rightGemNameText.text = journalDatabase.getGemName(gemIndex);
@@ -132,7 +135,7 @@ public class Jounal : MonoBehaviour
             leftButton.gameObject.SetActive(true);
         }
 
-        if(currentPage >= numGems / 2)
+        if(currentPage >= numPages)
         {
             rightButton.gameObject.SetActive(false);
         }

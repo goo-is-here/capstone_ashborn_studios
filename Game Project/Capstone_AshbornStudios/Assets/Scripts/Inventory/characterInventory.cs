@@ -18,7 +18,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
     public bool showingInventory = false;
     [SerializeField] int maxItem = 99;
     public int selectedSlotNum = -1;
-    List<Item> tempList = new List<Item>();
+    public List<Item> tempList = new List<Item>();
     public pickUpItem[] obj;
     public FurnitureObject[] furniture;
     [SerializeField] placeObject placeItem;
@@ -40,7 +40,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
         }
         if(tempList != null)
         {
-            print(tempList.Count);
+            print("bitch" + tempList.Count);
             foreach (Item ite in tempList)
             {
                 if(ite.enu == ItemEnum.FURNITURE)

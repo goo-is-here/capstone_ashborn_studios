@@ -34,7 +34,11 @@ public class gem : MonoBehaviour
         {
             gemSpawner.GetComponent<SpawnGems>().setGemAsCollected(gemID);
             audioSource.PlayOneShot(audioClip);
-            gemNotification.SetupNotification(icon, gemName, gemID);
+            if(gemNotification != null)
+            {
+                gemNotification.SetupNotification(icon, gemName, gemID);
+            }
+
             Collect();
         }
     }
