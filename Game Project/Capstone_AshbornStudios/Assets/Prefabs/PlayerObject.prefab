@@ -1387,7 +1387,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f94370ac1146c064db7224e874e0b5af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Jounal
-  numPages: 9
+  numPages: 7
   numGems: 16
   leftPage: {fileID: 4711493313250548560}
   rightPage: {fileID: 2880170031331253528}
@@ -1409,7 +1409,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 4d86ee0db26d2b945814cbc1b3b5c0e0, type: 3}
   - {fileID: 21300000, guid: c305cffa2d0199346a6410a518a234ea, type: 3}
   - {fileID: 21300000, guid: 19b40d1d48b18db468c765ee80be0eaf, type: 3}
-  - {fileID: 21300000, guid: 021721b40e3277b41a8fc8c14d3595f8, type: 3}
+  - {fileID: 21300000, guid: ac70ac4fa991de9478f787aba33b7f6c, type: 3}
   - {fileID: 21300000, guid: f28417b90122b684ea6aef92974b1e97, type: 3}
   - {fileID: 21300000, guid: 931ddd5d7b9cfc84aba918f60952af19, type: 3}
   - {fileID: 21300000, guid: e980bb660f7ba894a8d64c9a5cfedc78, type: 3}
@@ -1421,6 +1421,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 98f629877221bc341bc9bc7cb899806a, type: 3}
   - {fileID: 21300000, guid: 85deb7269bdebfa4da24ae5ba193992e, type: 3}
   pause: {fileID: 0}
+  currentPage: 0
   isOpen: 0
 --- !u!1 &4019239125229406920
 GameObject:

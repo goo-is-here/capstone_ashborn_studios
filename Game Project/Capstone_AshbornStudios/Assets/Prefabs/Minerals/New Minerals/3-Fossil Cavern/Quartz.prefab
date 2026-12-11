@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7654349362080379972}
   - component: {fileID: 5610712700122890382}
   - component: {fileID: -720108141350488586}
+  - component: {fileID: -7917888015403146291}
   m_Layer: 0
   m_Name: Quartz
   m_TagString: Untagged
@@ -109,3 +110,24 @@ MonoBehaviour:
   count: 1
   enu: 5
   worldPrefab: {fileID: 11400000, guid: 552606f4a4b064744bf8b4291eafaa6c, type: 2}
+--- !u!135 &-7917888015403146291
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6259366905165291867}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}

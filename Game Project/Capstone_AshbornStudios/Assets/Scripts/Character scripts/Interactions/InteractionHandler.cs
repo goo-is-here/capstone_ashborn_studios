@@ -1,3 +1,4 @@
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -8,6 +9,9 @@ public class InteractionHandler : MonoBehaviour
     public Transform cam;
     public LayerMask interactableLayermask;
     public bool canInteract = true;
+    public TextMeshProUGUI interactionText;
+
+    bool alreadyDisabled = false;
 
     //Tries to interact with object
     public void Interact()
@@ -35,13 +39,16 @@ public class InteractionHandler : MonoBehaviour
             {
                 if (interactable.CanInteract(this))
                 {
-                    
-                }
-                else
-                {
-
+                    interactionText.text = interactable.GetInteractionText(this);
+                    interactionText.enabled = true;
+                    alreadyDisabled = false;
                 }
             }
+        }
+        else if (!alreadyDisabled)
+        {
+            alreadyDisabled = true;
+            interactionText.enabled = false;
         }
     }
 }

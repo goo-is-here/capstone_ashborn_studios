@@ -23,6 +23,9 @@ public class GemNotification : MonoBehaviour
             {
                 GetComponent<Canvas>().enabled = false;
                 isActive = false;
+            }
+            if (Input.GetKeyDown(KeyCode.Space))
+            {
                 player.canMove = true;
             }
         }

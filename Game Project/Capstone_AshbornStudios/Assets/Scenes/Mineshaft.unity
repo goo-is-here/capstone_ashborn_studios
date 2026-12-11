@@ -5365,6 +5365,17 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1203149522}
   m_Mesh: {fileID: -6134458658867757819, guid: eb6fff5372d95154196e115e5d0ce88a, type: 3}
+--- !u!114 &1217455556 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6544634152337234854, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+  m_PrefabInstance: {fileID: 8678092430102807404}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1 &1232212355
 GameObject:
   m_ObjectHideFlags: 0
@@ -6924,6 +6935,8 @@ MonoBehaviour:
   dist: 2
   index: 1
   manager: {fileID: 0}
+  interactionText: Press E to Leave Mine
+  interactionTextBox: {fileID: 1217455556}
 --- !u!65 &1475737218
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8584,6 +8597,8 @@ MonoBehaviour:
   dist: 2
   index: 1
   manager: {fileID: 0}
+  interactionText: Press E to Leave Mine
+  interactionTextBox: {fileID: 1217455556}
 --- !u!1 &1811698293
 GameObject:
   m_ObjectHideFlags: 0
@@ -10521,6 +10536,10 @@ PrefabInstance:
       propertyPath: pause
       value: 
       objectReference: {fileID: 8678092430102807405}
+    - target: {fileID: 7312923648407534505, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: interactionText
+      value: 
+      objectReference: {fileID: 1217455556}
     - target: {fileID: 7956555298906818836, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
       propertyPath: inventory
       value: 
