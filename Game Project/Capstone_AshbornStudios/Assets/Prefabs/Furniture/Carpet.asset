@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 75862d49135244142a0a4bdbaabbce77, type: 3}
-  m_Name: Bed
+  m_Name: Carpet
   m_EditorClassIdentifier: Assembly-CSharp::FurnitureObject
-  itemName: Bed
-  icon: {fileID: 21300000, guid: 57b116100601e9743bd2dbd6dc295272, type: 3}
+  itemName: Carpet
+  icon: {fileID: 21300000, guid: 6b6f94376b205c240bec9d02c6eb5bc0, type: 3}
   enu: 6
-  worldPrefab: {fileID: 2346741247709846272, guid: a1e182fe5460a524ca31732a151c2c3d, type: 3}
+  worldPrefab: {fileID: 6166810403363558546, guid: 2bc09683041ba364882e89df3635c0f9, type: 3}
