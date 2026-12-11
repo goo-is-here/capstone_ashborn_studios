@@ -43,7 +43,7 @@ public class toolUpgrade : MonoBehaviour
             {
                 print(store.toolUpgrades[store.currentTool].recipe.Length);
                 GameObject slot = Instantiate(store.recipeIngredient, store.recipeHolder.transform);
-                string text = "" + store.toolUpgrades[store.currentTool].recipe[i].count;
+                string text = store.getAmount(store.toolUpgrades[store.currentTool].recipe[i]);
                 slots[i] = slot;
                 slot.GetComponent<recipeHolder>().setText(text);
                 slot.GetComponent<recipeHolder>().setImage(store.toolUpgrades[store.currentTool].recipe[i].icon);

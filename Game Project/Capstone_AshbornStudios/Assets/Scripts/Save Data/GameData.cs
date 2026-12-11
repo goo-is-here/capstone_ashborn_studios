@@ -37,6 +37,7 @@ public class GameData
     public int[] spawnedFurnitureRotation;
     public int numFurniture = 2;
     public float distanceModifier = 1f;
+    public int lantern;
     public GameData()
     {
         this.treasureHolder = new List<string>();
@@ -62,6 +63,7 @@ public class GameData
         this.tool = 0;
         this.objectNum = 0;
         this.invent = 0;
+        this.lantern = 0;
         this.maxPassives = 1;
         this.tutorial = false;
         this.clawIndex = 0;

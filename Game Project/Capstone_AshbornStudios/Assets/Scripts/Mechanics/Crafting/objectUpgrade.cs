@@ -13,8 +13,8 @@ public class objectUpgrade : MonoBehaviour
     }
     public void objectUnlockAction()
     {
-        
-        if(store.currentObject < store.objectsToUnlock.Count)
+
+        if (store.currentObject < store.objectsToUnlock.Count)
         {
             store.removeItems(store.objectsToUnlockRecipe[store.currentObject]);
             store.addItem();
@@ -36,10 +36,10 @@ public class objectUpgrade : MonoBehaviour
             {
                 GameObject slot = Instantiate(store.recipeIngredient, store.recipeHolder.transform);
                 slots[i] = slot;
-                string text = "" + store.objectsToUnlockRecipe[store.currentObject].recipe[i].count;
+                string text = store.getAmount(store.objectsToUnlockRecipe[store.currentObject].recipe[i]);
                 slot.GetComponent<recipeHolder>().setText(text);
                 slot.GetComponent<recipeHolder>().setImage(store.objectsToUnlockRecipe[store.currentObject].recipe[i].icon);
-                
+
             }
         }
         if (!gameObject.GetComponent<Button>().interactable)

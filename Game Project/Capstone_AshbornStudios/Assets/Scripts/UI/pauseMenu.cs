@@ -42,7 +42,7 @@ public class pauseMenu : MonoBehaviour, IDataPersistence
     // Update is called once per frame
     void Update()
     {
-        if (pause.activeSelf || tutorialObject.activeSelf)
+        if (pause.activeSelf || tutorialObject.activeSelf || crafting.activeSelf)
         {
             cont.canMove = false;
             Cursor.lockState = CursorLockMode.None;

@@ -9,9 +9,11 @@ public class storeScript : MonoBehaviour, IDataPersistence
     public List<FurnitureObject> objectsToUnlock;
     public List<Recipe> objectsToUnlockRecipe;
     public List<Recipe> inventoryUpgrade;
+    public List<Recipe> lanternUpgrade;
     public int currentTool;
     public int currentObject;
     public int currentInventory;
+    public int currentLantern;
     Vector3 startPosition;
     [SerializeField] Transform swingAmount;
     public GameObject recipeHolder;
@@ -154,6 +156,26 @@ public class storeScript : MonoBehaviour, IDataPersistence
 
         return true;
     }
+    public string getAmount(Node recipe)
+    {
+            if (recipe == null)
+                return "0 / 0";
+
+            int totalCount = 0;
+
+            foreach (Item inventoryItem in playerInventory.inventoryItemList)
+            {
+                if (inventoryItem != null && inventoryItem.enu == recipe.enu)
+                {
+                    totalCount += inventoryItem.count;
+                }
+            }
+
+        if (totalCount < recipe.count)
+            return totalCount + " / " + recipe.count;
+        else
+            return totalCount + " / " + recipe.count;
+    }
     public void removeItems(Recipe recipe)
     {
         for (int i = 0; i < recipe.recipe.Length; i++)
@@ -171,6 +193,7 @@ public class storeScript : MonoBehaviour, IDataPersistence
         currentTool = data.tool;
         currentObject = data.objectNum;
         currentInventory = data.invent;
+        currentLantern = data.lantern;
         activateObjects();
     }
     //save variables into game data
@@ -182,6 +205,7 @@ public class storeScript : MonoBehaviour, IDataPersistence
             data.tool = currentTool;
             data.objectNum = currentObject;
             data.invent = currentInventory;
+            data.lantern = currentLantern;
         }
 
     }
