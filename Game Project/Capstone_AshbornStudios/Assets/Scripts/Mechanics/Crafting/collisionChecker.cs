@@ -7,7 +7,7 @@ public class collisionChecker : MonoBehaviour
     [SerializeField] MeshRenderer rend;
     [SerializeField] Material placingMaterial;
     [SerializeField] Material collisionMaterial;
-    [SerializeField] Material standardMaterial;
+    public Material standardMaterial;
     bool canPlace = true;
     public bool placed = false;
     furnitureManager furnitureManager;
@@ -16,21 +16,47 @@ public class collisionChecker : MonoBehaviour
     {
         invent = GameObject.FindGameObjectWithTag("Inventory").GetComponent<characterInventory>();
         furnitureManager = GameObject.FindGameObjectWithTag("FurnitureManager").GetComponent<furnitureManager>();
-        rend.material = placingMaterial;
+        if (!placed)
+        {
+
+            rend.material = placingMaterial;
+        }
     }
 
     // Update is called once per frame
     void Update()
     {
-        if(canPlace && Input.GetKeyDown(KeyCode.Return) && !placed)
+        if (placed)
+            return;
+
+        // Cancel furniture placement
+        if (Input.GetKeyDown(KeyCode.Q))
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        // Confirm furniture placement
+        if (canPlace && Input.GetKeyDown(KeyCode.Return))
         {
             placed = true;
+
             rend.material = standardMaterial;
             col.isTrigger = false;
+
             furnitureManager.receivePosition(transform.position);
+
             invent.furnitureToDestroy = null;
             invent.removeCurrentFurniture();
         }
+    }
+    public void managerPlace()
+    {
+        placed = true;
+
+        rend.material = standardMaterial;
+        col.isTrigger = false;
+
     }
     private void OnTriggerExit(Collider other)
     {

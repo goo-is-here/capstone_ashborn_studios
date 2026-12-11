@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0, g: 0, b: 0, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 0}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -1651,11 +1651,11 @@ Light:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 410087039}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 12
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 2
+  m_Intensity: 0.15
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -1698,7 +1698,7 @@ Light:
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
-  m_ColorTemperature: 2890
+  m_ColorTemperature: 4672
   m_UseColorTemperature: 1
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
@@ -3967,7 +3967,7 @@ MonoBehaviour:
   priority: 0
   blendDistance: 0
   weight: 1
-  sharedProfile: {fileID: 11400000, guid: 10fc4df2da32a41aaa32d77bc913491c, type: 2}
+  sharedProfile: {fileID: 11400000, guid: 8ae72556508a7ca4eb9667827a9be2b0, type: 2}
 --- !u!4 &832575519
 Transform:
   m_ObjectHideFlags: 0
@@ -7035,7 +7035,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7956555298906818836, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
   m_PrefabInstance: {fileID: 4218721442534786265}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4218721442534786268}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 39068c079f3cc1844a42db80f262f4cf, type: 3}
@@ -10588,10 +10588,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5550883922436805368, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
-      propertyPath: pLight
-      value: 
-      objectReference: {fileID: 4218721442534786269}
-    - target: {fileID: 5550883922436805368, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
       propertyPath: notificationText
       value: 
       objectReference: {fileID: 2047674994}
@@ -10611,10 +10607,6 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 1085251757}
-    - target: {fileID: 7956555298906818836, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
-      propertyPath: desperation
-      value: 
-      objectReference: {fileID: 4218721442534786268}
     - target: {fileID: 7956555298906818836, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
       propertyPath: mineralPopupSpawner
       value: 
@@ -10640,16 +10632,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f94370ac1146c064db7224e874e0b5af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Jounal
---- !u!1 &4218721442534786268 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 234764343334364607, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
-  m_PrefabInstance: {fileID: 4218721442534786265}
-  m_PrefabAsset: {fileID: 0}
---- !u!108 &4218721442534786269 stripped
-Light:
-  m_CorrespondingSourceObject: {fileID: 3967123803051783792, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
-  m_PrefabInstance: {fileID: 4218721442534786265}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8678092430102807404
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10771,6 +10753,10 @@ PrefabInstance:
       value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: placeItem
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: throwSpeed
       value: 200
       objectReference: {fileID: 0}
@@ -10862,6 +10848,26 @@ PrefabInstance:
       propertyPath: 'obj.Array.data[17]'
       value: 
       objectReference: {fileID: -1918790247756729933, guid: 6f1c8a583643d6042b8324caf40f4238, type: 3}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: furniture.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'furniture.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: c373585948b502445882294d75efc9b4, type: 2}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'furniture.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: bff110b78a008c84798748d3c9a9b831, type: 2}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'furniture.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 49558bed01728c944879c35a4dbd8a6c, type: 2}
+    - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: 'furniture.Array.data[4]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 5b9eb452b244ecf4b8f1336245016373, type: 2}
     - target: {fileID: 1048728210573436511, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: inventorySlotParent.Array.size
       value: 3
@@ -11389,6 +11395,10 @@ PrefabInstance:
     - target: {fileID: 4987686741348656174, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5006533937497303638, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5089659211525240840, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
       propertyPath: m_AnchorMax.y

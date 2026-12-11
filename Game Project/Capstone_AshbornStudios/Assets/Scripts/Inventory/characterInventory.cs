@@ -399,6 +399,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
     //Load data. Read variables from game data into variables here
     public void LoadData(GameData data)
     {
+        numSlots = data.numSlots;
         //StartCoroutine(DelayedLoadData(data));
         foreach (Item ite in data.inventory)
         {
@@ -470,6 +471,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
     //save variables into game data
     public void SaveData(ref GameData data)
     {
+        data.numSlots = numSlots;
         if (data != null)
         {
             data.inventory.Clear();

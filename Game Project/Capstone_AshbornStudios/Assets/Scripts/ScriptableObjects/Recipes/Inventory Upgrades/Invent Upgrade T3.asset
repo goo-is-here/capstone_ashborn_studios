@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Invent Upgrade T3
   m_EditorClassIdentifier: Assembly-CSharp::Recipe
   recipe:
-  - icon: {fileID: 21300000, guid: 7eb82628ec9c8614b812e22fdfa4b7ce, type: 3}
+  - icon: {fileID: 21300000, guid: b813310f38a89b74b87f038c8c09c41f, type: 3}
     enu: 3
     Name: 
     count: 20

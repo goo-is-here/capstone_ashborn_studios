@@ -4,7 +4,6 @@ using System.Xml;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
-using static UnityEditor.MaterialProperty;
 
 public class Lantern : MonoBehaviour, IDataPersistence
 {

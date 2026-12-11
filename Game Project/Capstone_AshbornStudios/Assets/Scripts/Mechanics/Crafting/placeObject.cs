@@ -14,14 +14,39 @@ public class placeObject : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        furnitureManager = GameObject.FindGameObjectWithTag("FurnitureManager").GetComponent<furnitureManager>();
+        GameObject managerObject = GameObject.FindGameObjectWithTag("FurnitureManager");
+
+        if (managerObject == null)
+        {
+            Debug.Log("FurnitureManager not found. Furniture placement disabled in this scene.");
+            enabled = false;
+            return;
+        }
+
+        furnitureManager = managerObject.GetComponent<furnitureManager>();
+
+        if (invent == null)
+        {
+            invent = FindFirstObjectByType<characterInventory>();
+        }
+
+        if (invent == null)
+        {
+            Debug.LogError("CharacterInventory not found!");
+            enabled = false;
+            return;
+        }
+
         StartCoroutine(moveObject());
     }
 
     // Update is called once per frame
     void Update()
     {
-        if(invent.selectedSlotNum >= 0 && invent.selectedSlotNum < invent.hotBarSlots && invent.furnitureToDestroy != null)
+        if (invent == null || furnitureManager == null || furniture == null)
+            return;
+
+        if (invent.selectedSlotNum >= 0 && invent.selectedSlotNum < invent.hotBarSlots && invent.furnitureToDestroy != null)
         {
             if (!refreshed && furniture != null && !furniture.GetComponent<collisionChecker>().placed && placeItem)
             {
@@ -42,12 +67,22 @@ public class placeObject : MonoBehaviour
     }
     IEnumerator moveObject()
     {
+        if (furniture == null)
+            yield break;
+
         refreshed = true;
+
         RaycastHit hit;
-        if(Physics.Raycast(Camera.main.transform.position, Camera.main.transform.TransformDirection(Vector3.forward), out hit, Mathf.Infinity, groundMask)){
+
+        if (Physics.Raycast(Camera.main.transform.position,
+            Camera.main.transform.TransformDirection(Vector3.forward),
+            out hit, Mathf.Infinity, groundMask))
+        {
             furniture.transform.position = hit.point;
         }
+
         yield return new WaitForSeconds(refreshRate);
+
         refreshed = false;
     }
 }
