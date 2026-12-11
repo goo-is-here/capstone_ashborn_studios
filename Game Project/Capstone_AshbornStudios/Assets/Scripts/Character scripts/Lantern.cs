@@ -1,5 +1,6 @@
 using JetBrains.Annotations;
 using System.Collections;
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -23,9 +24,13 @@ public class Lantern : MonoBehaviour, IDataPersistence
 
     public MeshRenderer lanternMesh;
     public float upgradeAmount = 10f;
+
+    bool playedCountdown = false;
+    bool canDisplayText = true;
+    public GameObject notificationText;
+
     public void SaveData(ref GameData data)
     {
-        data.lanternUnlocked = lanternUnlocked;
         data.distanceModifier = detectionDistanceModifier;
     }
 
@@ -33,8 +38,6 @@ public class Lantern : MonoBehaviour, IDataPersistence
     {
         
         detectionDistanceModifier = data.distanceModifier;
-        print(data.lanternUnlocked);
-        lanternUnlocked = data.lanternUnlocked;
         
     }
 
@@ -118,6 +121,10 @@ public class Lantern : MonoBehaviour, IDataPersistence
         else
         {
             lanternMat.SetFloat("_Mult", defaultBrightness);
+            if (canDisplayText)
+            {
+                StartCoroutine(DisplayPopup());
+            }
         }
 
 
@@ -143,5 +150,17 @@ public class Lantern : MonoBehaviour, IDataPersistence
         float finalModifier = (dot + 1.0f) * 0.5f;
         return finalModifier;
 
+    }
+
+    IEnumerator DisplayPopup()
+    {
+        canDisplayText = false;
+        notificationText.SetActive(true);
+        yield return new WaitForSeconds(5.0f);
+
+        notificationText.SetActive(false);
+        
+        yield return new WaitForSeconds(5.0f);
+        canDisplayText = true;
     }
 }

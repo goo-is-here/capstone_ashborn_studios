@@ -116,6 +116,11 @@ public class molePopUp : MonoBehaviour
         if (notUp)
         {
             yield return new WaitForSeconds(timeToWaitBeforeGoingDown);
+            audioSource.PlayOneShot(digDownSound);
+        }
+        else
+        {
+            audioSource.PlayOneShot(digUpSound);
         }
 
         while (time < duration)

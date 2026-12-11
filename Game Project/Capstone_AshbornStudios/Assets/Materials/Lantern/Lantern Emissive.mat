@@ -46,7 +46,7 @@ Material:
     - _PulseSpeedMultiplier: 1.5
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _Step: 0.9662723
+    - _Step: 0
     m_Colors:
     - _Gem_Color: {r: 0.045283936, g: 0.9622642, b: 0, a: 1}
     - _Original_Color: {r: 1, g: 0.8863106, b: 0.39811313, a: 1}
