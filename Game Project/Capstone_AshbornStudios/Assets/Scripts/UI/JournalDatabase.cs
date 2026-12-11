@@ -42,7 +42,7 @@ namespace Journal
             {
                 if (journalData.journalPages[i].gemID == gemID)
                 {
-                    return journalData.journalPages[i].gemID;
+                    return journalData.journalPages[i].gemNumber;
                 }
             }
             return 000000000;

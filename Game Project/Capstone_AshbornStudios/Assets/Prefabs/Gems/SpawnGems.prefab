@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1065186208742710220
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3324866360638451272}
+  - component: {fileID: 283000495884013497}
+  m_Layer: 0
+  m_Name: SpawnGems
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3324866360638451272
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1065186208742710220}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &283000495884013497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1065186208742710220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 065ca08760ee2ff4ab93f4dcc29530ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnGems
+  minSpawnRadius: 25
+  maxSpawnRadius: 40
+  maxVerticleOffset: 40
+  biomeOrigins:
+  - {x: 54, y: -40, z: 9}
+  - {x: 54, y: -112, z: 9}
+  - {x: 0, y: 364, z: 0}
+  - {x: 0, y: 364, z: 0}
+  - {x: 0, y: 364, z: 0}
+  - {x: 0, y: 364, z: 0}
+  biomeOneGems:
+  - {fileID: 4587991347549789423, guid: 9fb0e0decdc3b7345b856885096174c9, type: 3}
+  - {fileID: 3203766576803640943, guid: 9b2bdb6816a35a24c93f1b13d4fbdd9b, type: 3}
+  - {fileID: 2761884142823852191, guid: 6d947417c93c84e4cae181909c698cc7, type: 3}
+  biomeTwoGems:
+  - {fileID: 8254325659473697131, guid: 65535119c144b4247bd719a86ca8e4f6, type: 3}
+  - {fileID: 1771398808519609556, guid: b33573f570835cd4e84a86ca78af7240, type: 3}
+  - {fileID: 2761884142823852191, guid: 6d947417c93c84e4cae181909c698cc7, type: 3}
+  biomeThreeGems:
+  - {fileID: 6861261679599805170, guid: db435e93b1fcfee4fa602b16a797e790, type: 3}
+  - {fileID: 5273847748631743621, guid: d4a017ac0809d3a4a9a2c3631390d0d1, type: 3}
+  - {fileID: 3788539029883126699, guid: e84a0bcedb9ee164ea24d0a37692a052, type: 3}
+  biomeFourGems:
+  - {fileID: 696500477156163802, guid: b168c014cea43ab49831697c8c112464, type: 3}
+  - {fileID: 6529734464561373479, guid: 016bbda21825c524686c01cb183b7cae, type: 3}
+  - {fileID: 7056030598220829989, guid: 655cba5b24c31ab4595d3a886f45c12c, type: 3}
+  biomeFiveGems:
+  - {fileID: 1771398808519609556, guid: f3fbe7df769678640bf2dc25f564088d, type: 3}
+  - {fileID: 2543811510062714198, guid: a5febb5a619d25d4b96874f9530d8913, type: 3}
+  - {fileID: 8153618097435418682, guid: 156f0bdd93baf384c9196fa78ee045a2, type: 3}
+  biomeSixGems:
+  - {fileID: 8720058275535586366, guid: cb441904c0c7fcc4dabf072696a7edea, type: 3}
+  - {fileID: 669264054549336159, guid: 94446d64692e26048ab794a25f1fa1a0, type: 3}
+  - {fileID: 2894473506814120880, guid: 580554ca9a81e894ab0b27bcd4dc79cb, type: 3}
+  winDisplay: {fileID: 0}
+  forceSpawnGems: 0

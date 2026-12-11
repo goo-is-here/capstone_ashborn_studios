@@ -3934,83 +3934,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 819925307}
   m_Mesh: {fileID: -6134458658867757819, guid: eb6fff5372d95154196e115e5d0ce88a, type: 3}
---- !u!1 &821335405
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 821335407}
-  - component: {fileID: 821335406}
-  m_Layer: 0
-  m_Name: SpawnGems
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &821335406
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 821335405}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 065ca08760ee2ff4ab93f4dcc29530ee, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpawnGems
-  minSpawnRadius: 25
-  maxSpawnRadius: 40
-  maxVerticleOffset: 40
-  biomeOrigins:
-  - {x: 54, y: -40, z: 9}
-  - {x: 54, y: -112, z: 9}
-  - {x: 0, y: 364, z: 0}
-  biomeOneGems:
-  - {fileID: 696500477156163802, guid: b168c014cea43ab49831697c8c112464, type: 3}
-  - {fileID: 2543811510062714198, guid: a5febb5a619d25d4b96874f9530d8913, type: 3}
-  - {fileID: 6861261679599805170, guid: db435e93b1fcfee4fa602b16a797e790, type: 3}
-  biomeTwoGems:
-  - {fileID: 3788539029883126699, guid: e84a0bcedb9ee164ea24d0a37692a052, type: 3}
-  - {fileID: 7056030598220829989, guid: 655cba5b24c31ab4595d3a886f45c12c, type: 3}
-  - {fileID: 6861261679599805170, guid: db435e93b1fcfee4fa602b16a797e790, type: 3}
-  biomeThreeGems:
-  - {fileID: 8153618097435418682, guid: 156f0bdd93baf384c9196fa78ee045a2, type: 3}
-  - {fileID: 1771398808519609556, guid: f3fbe7df769678640bf2dc25f564088d, type: 3}
-  - {fileID: 3203766576803640943, guid: 9b2bdb6816a35a24c93f1b13d4fbdd9b, type: 3}
-  biomeFourGems:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  biomeFiveGems:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  biomeSixGems:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  winDisplay: {fileID: 752432763}
-  forceSpawnGems: 0
---- !u!4 &821335407
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 821335405}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -10481,6 +10404,67 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6134458658867757819, guid: eb6fff5372d95154196e115e5d0ce88a, type: 3}
+--- !u!1001 &2581479561302045288
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 283000495884013497, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: winDisplay
+      value: 
+      objectReference: {fileID: 752432763}
+    - target: {fileID: 1065186208742710220, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_Name
+      value: SpawnGems
+      objectReference: {fileID: 0}
+    - target: {fileID: 3324866360638451272, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3324866360638451272, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3324866360638451272, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3324866360638451272, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3324866360638451272, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3324866360638451272, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3324866360638451272, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3324866360638451272, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3324866360638451272, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3324866360638451272, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
 --- !u!1001 &4218721442534786265
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11999,7 +11983,7 @@ SceneRoots:
   - {fileID: 554876428}
   - {fileID: 513093233}
   - {fileID: 851782886}
-  - {fileID: 821335407}
+  - {fileID: 2581479561302045288}
   - {fileID: 1753961182}
   - {fileID: 867191020}
   - {fileID: 1475737221}

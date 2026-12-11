@@ -10,7 +10,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8179174631996270567, guid: a5febb5a619d25d4b96874f9530d8913, type: 3}
       propertyPath: gemName
-      value: Opal
+      value: Jasper
       objectReference: {fileID: 0}
     - target: {fileID: 6068939316862658, guid: a5febb5a619d25d4b96874f9530d8913, type: 3}
       propertyPath: m_Mesh

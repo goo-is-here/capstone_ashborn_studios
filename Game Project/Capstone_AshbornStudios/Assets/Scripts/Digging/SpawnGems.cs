@@ -30,13 +30,13 @@ public class SpawnGems : MonoBehaviour, IDataPersistence
 
     //the above arrays get added to the refrences array to centralize everything
 
-    public GameObject[,] gemReferences = new GameObject[3,3];
+    public GameObject[,] gemReferences = new GameObject[6,3];
 
     //the spawned gems stores refrences to the gems that have already been spawned into the world
-    public GameObject[,] spawnedGems = new GameObject[3,3];
+    public GameObject[,] spawnedGems = new GameObject[6,3];
 
     //purely used for saving and loading idk why but it only works but using a sperate array to store the positions for save and load
-    private Vector3[,] gemPositions = new Vector3[3, 3];
+    private Vector3[,] gemPositions = new Vector3[6,3];
 
     //for debugging
     public bool forceSpawnGems = false;
@@ -49,8 +49,12 @@ public class SpawnGems : MonoBehaviour, IDataPersistence
             spawnNewGems(1);
             spawnNewGems(2);
             spawnNewGems(3);
+            spawnNewGems(4);
+            spawnNewGems(5);
+            spawnNewGems(6);
         }
-        winDisplay.SetActive(false);
+        if(winDisplay != null)
+            winDisplay.SetActive(false);
     }
 
     //loads gems positions and created gems
@@ -60,6 +64,9 @@ public class SpawnGems : MonoBehaviour, IDataPersistence
         spawnNewGems(1);
         spawnNewGems(2);
         spawnNewGems(3);
+        spawnNewGems(4);
+        spawnNewGems(5);
+        spawnNewGems(6);
 
         for(int i = 0; i < gemReferences.GetLength(0); i++)
         {
