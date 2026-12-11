@@ -56,7 +56,7 @@ MonoBehaviour:
   - {fileID: 1976159568946039732, guid: f528290da68539848b692d240099e890, type: 3}
   - {fileID: 5156934434553469900, guid: 6f1c8a583643d6042b8324caf40f4238, type: 3}
   - {fileID: 6665815662974099256, guid: 1261652e42af0d244ad073f8931b3f7d, type: 3}
-  oreLimit: 5
+  oreLimit: 2
   seed: 0
   clutter: []
-  clutterChance: 0
+  clutterChance: 980

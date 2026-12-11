@@ -41,11 +41,7 @@ public class DirtGeneration : MonoBehaviour
                         GameObject newDirt = Instantiate(dirtPrefab, dirtPos, transform.rotation, transform);
                         newDirt.GetComponent<dirt>().setThis(i, j, k);
                         dirtParticles[i, j, k] = newDirt;
-                        int randChance = Random.Range(0, 100);
-                        if (randChance > clutterChance)
-                        {
-                            //oreBits[i, j, k] = oreCheck(newDirt.transform.position);
-                        }
+                        
                     }
                 }
             }
@@ -65,6 +61,20 @@ public class DirtGeneration : MonoBehaviour
                         }
                     }
                 }
+            }
+        }
+        oreGen();
+    }
+    private void oreGen()
+    {
+        for(int i = 0; i < oreLimit; i++)
+        {
+            int randChancex = Random.Range(0, size);
+            int randChancey = Random.Range(0, size);
+            int randChancez = Random.Range(0, size);
+            if (dirtParticles[randChancex, randChancey, randChancez] != null)
+            {
+                oreBits[randChancex, randChancey, randChancez] = oreCheck(dirtParticles[randChancex, randChancey, randChancez].transform.position);
             }
         }
     }
