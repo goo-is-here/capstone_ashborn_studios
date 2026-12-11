@@ -213,7 +213,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: c03c5d382a336d34c94f8ae8af452530, type: 2}
+  - {fileID: 2100000, guid: dfdf37cd8678dd34ebe5d12022bd3afc, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -319,6 +319,8 @@ MonoBehaviour:
   - {fileID: 8300000, guid: d3de957d40c5ec94a9090b69d74608d9, type: 3}
   sfxAudioSource: {fileID: 1231395987933563640}
   bagAudioSource: {fileID: 8439455097863685015}
+  leftClaws: []
+  rightClaws: []
   posHub: {x: 0, y: 0, z: 0}
   posMine: {x: 0, y: 0, z: 0}
   additionalOreChance: 0
@@ -4109,7 +4111,7 @@ PrefabInstance:
     - target: {fileID: -7683639538908540063, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c03c5d382a336d34c94f8ae8af452530, type: 2}
+      objectReference: {fileID: 2100000, guid: dfdf37cd8678dd34ebe5d12022bd3afc, type: 2}
     - target: {fileID: 919132149155446097, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
       propertyPath: m_Name
       value: Dug Hands_Rigged
@@ -4117,7 +4119,7 @@ PrefabInstance:
     - target: {fileID: 1235302481550244708, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c03c5d382a336d34c94f8ae8af452530, type: 2}
+      objectReference: {fileID: 2100000, guid: dfdf37cd8678dd34ebe5d12022bd3afc, type: 2}
     - target: {fileID: 5866666021909216657, guid: e0f639c1f2593d24184acd81392ae0b2, type: 3}
       propertyPath: m_Controller
       value: 

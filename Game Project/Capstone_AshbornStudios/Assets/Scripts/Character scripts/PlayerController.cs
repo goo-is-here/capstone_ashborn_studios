@@ -72,7 +72,10 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     [SerializeField] AudioSource sfxAudioSource;
     [SerializeField] AudioSource bagAudioSource;
 
-    
+    [Header("Claw Upgrades")]
+    [SerializeField] GameObject[] leftClaws;
+    [SerializeField] GameObject[] rightClaws;
+
     enum sceneType { HUB, MINE};
     sceneType thisEnum = sceneType.HUB;
     public Vector3 posHub;
@@ -166,21 +169,28 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     }
     void setClaw()
     {
-        for(int i = 0; i < clawsLeft.Length; i++)
+        clawIndex = Mathf.Clamp(clawIndex, 0, clawsLeft.Length - 1);
+
+        for (int i = 0; i < clawsLeft.Length; i++)
         {
             clawsLeft[i].SetActive(false);
             clawsRight[i].SetActive(false);
         }
+
         clawsLeft[clawIndex].SetActive(true);
         clawsRight[clawIndex].SetActive(true);
     }
     public void upgradeClaws()
     {
         print("here");
+
         clawsLeft[clawIndex].SetActive(false);
         clawsRight[clawIndex].SetActive(false);
+
         clawIndex++;
-        Mathf.Clamp(clawIndex, 0, clawsLeft.Length - 1);
+
+        clawIndex = Mathf.Clamp(clawIndex, 0, clawsLeft.Length - 1);
+
         clawsLeft[clawIndex].SetActive(true);
         clawsRight[clawIndex].SetActive(true);
     }
