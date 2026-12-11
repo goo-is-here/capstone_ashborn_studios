@@ -136,6 +136,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 89f07980520be2140aede5607f623838, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 89f07980520be2140aede5607f623838, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 89f07980520be2140aede5607f623838, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 89f07980520be2140aede5607f623838, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.075
       objectReference: {fileID: 0}
@@ -225,13 +237,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lantern
   lanternMat: {fileID: 2100000, guid: 5cb564fa82dfb294692bc97ef09683fa, type: 2}
-  defaultDetectionDistance: 15
+  defaultDetectionDistance: 12
   detectionDistanceModifier: 1
   player: {fileID: 0}
   defaultBrightness: 0.5
   minBrightness: 5
   maxBrightness: 20
-  pLight: {fileID: 2746825101955358445}
+  pLight: {fileID: 0}
   lanternUnlocked: 1
   lanternMesh: {fileID: 0}
   upgradeAmount: 10
+  notificationText: {fileID: 0}
+  speed: 2

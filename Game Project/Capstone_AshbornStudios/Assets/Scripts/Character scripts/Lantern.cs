@@ -1,8 +1,10 @@
 using JetBrains.Annotations;
 using System.Collections;
+using System.Xml;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using static UnityEditor.MaterialProperty;
 
 public class Lantern : MonoBehaviour, IDataPersistence
 {
@@ -25,9 +27,13 @@ public class Lantern : MonoBehaviour, IDataPersistence
     public MeshRenderer lanternMesh;
     public float upgradeAmount = 10f;
 
-    bool playedCountdown = false;
+    bool alreadyDisplayedText = false;
     bool canDisplayText = true;
-    public GameObject notificationText;
+    public TextMeshProUGUI notificationText;
+
+    [SerializeField] private float speed = 2f;
+
+    private int tweenId = -1;
 
     public void SaveData(ref GameData data)
     {
@@ -89,6 +95,12 @@ public class Lantern : MonoBehaviour, IDataPersistence
             return;
         }
 
+        float alpha = Mathf.PingPong(Time.time * speed, 1f);
+
+        Color c = notificationText.color;
+        c.a = alpha;
+        notificationText.color = c;
+
         closestGem = gems[0];
         foreach(GameObject gem in gems)
         {
@@ -102,10 +114,19 @@ public class Lantern : MonoBehaviour, IDataPersistence
         
         if(closestGem.GetComponent<gem>().collected != true)
         {
+
             float distanceFromGem = Vector3.Distance(transform.position, closestGem.transform.position);
             if (distanceFromGem < defaultDetectionDistance * detectionDistanceModifier)
             {
-                //print("GemDetected");
+                if (canDisplayText && !alreadyDisplayedText)
+                {
+                    alreadyDisplayedText = true;
+                    StartCoroutine(DisplayPopup());
+                }
+            }
+            else
+            {
+                alreadyDisplayedText = false;
             }
             float newMult = 0f;
 
@@ -121,10 +142,6 @@ public class Lantern : MonoBehaviour, IDataPersistence
         else
         {
             lanternMat.SetFloat("_Mult", defaultBrightness);
-            if (canDisplayText)
-            {
-                StartCoroutine(DisplayPopup());
-            }
         }
 
 
@@ -154,12 +171,11 @@ public class Lantern : MonoBehaviour, IDataPersistence
 
     IEnumerator DisplayPopup()
     {
-        canDisplayText = false;
-        notificationText.SetActive(true);
+        notificationText.gameObject.SetActive(true);
         yield return new WaitForSeconds(5.0f);
 
-        notificationText.SetActive(false);
-        
+        notificationText.gameObject.SetActive(false);
+
         yield return new WaitForSeconds(5.0f);
         canDisplayText = true;
     }
