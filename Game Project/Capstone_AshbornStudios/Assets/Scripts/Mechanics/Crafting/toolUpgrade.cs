@@ -22,6 +22,9 @@ public class toolUpgrade : MonoBehaviour
 
     public void updateToolPreview()
     {
+        if (nextToolImage == null || store == null)
+            return;
+
         if (store.currentTool + 1 < toolTierSprites.Length)
         {
             nextToolImage.sprite = toolTierSprites[store.currentTool + 1];
@@ -61,6 +64,9 @@ public class toolUpgrade : MonoBehaviour
     
     public void showRecipe()
     {
+
+        hideRecipe();
+
         updateToolPreview();
 
         if (store.currentTool < store.toolUpgrades.Count)
@@ -86,13 +92,19 @@ public class toolUpgrade : MonoBehaviour
     public void hideRecipe()
     {
         StopAllCoroutines();
+
+        if (slots == null)
+            return;
+
         for (int i = 0; i < slots.Length; i++)
         {
-            if(slots[i] != null)
+            if (slots[i] != null)
             {
                 Destroy(slots[i]);
             }
         }
+
+        slots = null;
     }
     IEnumerator talkingMole(string text)
     {

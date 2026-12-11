@@ -22,6 +22,9 @@ public class inventoryUpgrade : MonoBehaviour
     }
     public void updateInventoryPreview()
     {
+        if (nextInventoryImage == null || store == null)
+            return;
+
         if (store.currentInventory + 1 < inventoryTierSprites.Length)
         {
             nextInventoryImage.sprite = inventoryTierSprites[store.currentInventory + 1];
@@ -57,6 +60,8 @@ public class inventoryUpgrade : MonoBehaviour
     }
     public void showRecipe()
     {
+        hideRecipe();
+
         if (store.currentInventory < store.inventoryUpgrade.Count)
         {
             StartCoroutine(talkingMole(store.inventoryUpgrade[store.currentInventory].moleComment));
@@ -80,10 +85,19 @@ public class inventoryUpgrade : MonoBehaviour
     public void hideRecipe()
     {
         StopAllCoroutines();
+
+        if (slots == null)
+            return;
+
         for (int i = 0; i < slots.Length; i++)
         {
-            Destroy(slots[i]);
+            if (slots[i] != null)
+            {
+                Destroy(slots[i]);
+            }
         }
+
+        slots = null;
     }
     IEnumerator talkingMole(string text)
     {

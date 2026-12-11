@@ -19,11 +19,11 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     public float climbForce = .5f;
     public float Gravity = -30f;
     public float sensitivity = 1f;
-    
+
 
     [Header("Tool Stats")]
     public float damageVal;
-    public float durability;      
+    public float durability;
     public float maxDurability;
     public float diggingReach = 3f;
     public float diggingRange = 5f;
@@ -76,7 +76,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     [SerializeField] GameObject[] leftClaws;
     [SerializeField] GameObject[] rightClaws;
 
-    enum sceneType { HUB, MINE};
+    enum sceneType { HUB, MINE };
     sceneType thisEnum = sceneType.HUB;
     public Vector3 posHub;
     public Vector3 posMine;
@@ -105,12 +105,12 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     {
         //grabs this objects characterController script, it is required so it SHOULD never be null
         characterController = GetComponent<CharacterController>();
-        if(characterController == null)
+        if (characterController == null)
         {
             Debug.LogError("Character controller not added");
         }
         //must set manually
-        if(climbingObject == null)
+        if (climbingObject == null)
         {
             Debug.LogError("Foot not set");
         }
@@ -135,11 +135,11 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         //gets the animator in children
         anim = GetComponentInChildren<Animator>();
         setClaw();
-        if(SceneManager.GetActiveScene().buildIndex == 1 && posHub != Vector3.zero)
+        if (SceneManager.GetActiveScene().buildIndex == 1 && posHub != Vector3.zero)
         {
             desperation.transform.localPosition = posHub;
         }
-        else if(SceneManager.GetActiveScene().buildIndex == 2 && posMine != Vector3.zero)
+        else if (SceneManager.GetActiveScene().buildIndex == 2 && posMine != Vector3.zero)
         {
             desperation.transform.localPosition = posMine;
         }
@@ -199,9 +199,9 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     //Currently saving current scene, position per scene, damage of tool, durability of tool, max durability
     public void SaveData(ref GameData data)
     {
-        if(data != null)
+        if (data != null)
         {
-            
+
             data.scenceIndex = SceneManager.GetActiveScene().buildIndex;
             data.damageVal = this.damageVal;
             data.durability = this.durability;
@@ -217,7 +217,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             data.clawIndex = clawIndex;
             print("locations");
         }
-        
+
     }
     //gets max uses of the tool
     public int GetMaxUses()
@@ -225,11 +225,11 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         return Mathf.RoundToInt(maxDurability);
     }
 
-   //this moves the player with the character controller
+    //this moves the player with the character controller
     public void Move(Vector2 movementVector)
     {
         //checks if player has stopped
-        if(movementVector.x == 0f && movementVector.y == 0f)
+        if (movementVector.x == 0f && movementVector.y == 0f)
         {
             isWalking = false;
 
@@ -247,7 +247,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             {
                 playSound = false;
                 isPlayingSound = true;
-                
+
                 sfxAudioSource.PlayOneShot(walking);
                 StartCoroutine(soundRepeat(walking.length));
                 if (!bagAudioSource.isPlaying)
@@ -256,7 +256,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
                     bagAudioSource.Play();
                 }
             }
-            
+
             isWalking = true;
         }
 
@@ -273,7 +273,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
                 //basically controls the animation pausing while climbing the walls I fucking hope
 
                 anim.SetFloat("ClimbSpeed", Mathf.Abs(movementVector.y) > 0.01f ? 1f : 0f);
-               
+
 
                 move *= climbMoveSpeed * Time.deltaTime;
                 characterController.Move(move);
@@ -298,7 +298,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
                 characterController.Move(Vector3.up * verticalVelocity * Time.deltaTime);
             }
         }
-        
+
     }
 
     //rotates the player object and camera
@@ -314,7 +314,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             transform.localRotation = Quaternion.Euler(0, rotationY, 0);
             cam.transform.localRotation = Quaternion.Euler(Mathf.Clamp(rotationX, -90f, 90f), 0, 0);
         }
-        
+
     }
 
     //jump function, can only jump when grounded and when you can move
@@ -346,16 +346,16 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     //update
     void Update()
     {
-         //isJumping = false;
+        //isJumping = false;
 
         if (bar != null)
-           bar.fillAmount = durability / maxDurability;
-         if (Input.GetMouseButton(0) && canMine && canMove)
-         {
+            bar.fillAmount = durability / maxDurability;
+        if (Input.GetMouseButton(0) && canMine && canMove)
+        {
             isDigging = true;
             StartCoroutine(mineCooldown());
-         }
-        
+        }
+
 
         anim.SetBool("IsWalking", isWalking && !climbingObject.climbing);
         anim.SetBool("IsSprinting", isSprinting && !climbingObject.climbing);
@@ -382,7 +382,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
     //dig function
     public void Dig()
     {
-        
+
     }
 
     //updates the tool durability
@@ -391,7 +391,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         durability += dur;
         //makes sure the durability never goes below zero and if it breaks, plays the sound
         durability = Mathf.Clamp(durability, 0f, maxDurability);
-        if(durability == 0)
+        if (durability == 0)
         {
             sfxAudioSource.PlayOneShot(toolBreak);
         }
@@ -419,7 +419,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         float rand = Random.Range(0f, 1f);
         bool triggeredDoubleChance = false;
 
-        if(rand < additionalOreChance/100)
+        if (rand < additionalOreChance / 100)
         {
             inventory.addItem(ite, obj);
             triggeredDoubleChance = true;
@@ -480,7 +480,7 @@ public class PlayerController : MonoBehaviour, IDataPersistence
             canMove = true;*//*
         
     }*/
-    
+
     private Mesh mesh;
     private Vector3[] vertices;
     private IEnumerator mineCooldown()
@@ -517,11 +517,11 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         int rand = Random.Range(0, digSounds.Length - 1);
         int lastSound = rand;
         AudioClip soundToPlay = digSounds[rand];
-        if (hitDirt)sfxAudioSource.PlayOneShot(soundToPlay);
+        if (hitDirt) sfxAudioSource.PlayOneShot(soundToPlay);
 
         canMine = false;
         yield return new WaitForSeconds(mineSpeed / 2);
-        
+
         //play dig sound 2
         rand = Random.Range(0, digSounds.Length - 1);
         if (rand == lastSound)
@@ -532,13 +532,13 @@ public class PlayerController : MonoBehaviour, IDataPersistence
                 rand += 1;
         }
         AudioClip secondSoundToPlay = digSounds[rand];
-        if(hitDirt) sfxAudioSource.PlayOneShot(secondSoundToPlay);
+        if (hitDirt) sfxAudioSource.PlayOneShot(secondSoundToPlay);
 
 
         if (Physics.Raycast(ray, out hitInfo, diggingReach, blocksToDig))
         {
             Collider[] intersecting = Physics.OverlapSphere(hitInfo.point, diggingRange);
-            foreach(Collider col in intersecting)
+            foreach (Collider col in intersecting)
             {
                 if (col.CompareTag("Dirt"))
                 {
@@ -573,6 +573,9 @@ public class PlayerController : MonoBehaviour, IDataPersistence
 
     public void EquipLantern()
     {
+        if (lantern == null)
+            return;
+
         if (lantern.lanternUnlocked)
         {
             lantern.GetComponent<MeshRenderer>().enabled = true;
@@ -583,8 +586,12 @@ public class PlayerController : MonoBehaviour, IDataPersistence
 
     public void UnequipLantern()
     {
+        if (lantern == null)
+            return;
+
         lantern.GetComponent<MeshRenderer>().enabled = false;
         lantern.GetComponent<Light>().enabled = false;
+
         if (lantern.lanternUnlocked)
         {
             sfxAudioSource.PlayOneShot(lanternUnequip);

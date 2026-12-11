@@ -18,6 +18,9 @@ public class objectUpgrade : MonoBehaviour
 
     public void updateObjectPreview()
     {
+        if (nextObjectImage == null || store == null)
+            return;
+
         if (store.currentObject < furnitureSprites.Length &&
             store.currentObject < store.objectsToUnlock.Count)
         {
@@ -53,6 +56,8 @@ public class objectUpgrade : MonoBehaviour
     GameObject[] slots;
     public void showRecipe()
     {
+        hideRecipe();
+
         if (store.currentObject < store.objectsToUnlock.Count)
         {
             StartCoroutine(talkingMole(store.objectsToUnlockRecipe[store.currentObject].moleComment));
@@ -76,10 +81,19 @@ public class objectUpgrade : MonoBehaviour
     public void hideRecipe()
     {
         StopAllCoroutines();
+
+        if (slots == null)
+            return;
+
         for (int i = 0; i < slots.Length; i++)
         {
-            Destroy(slots[i]);
+            if (slots[i] != null)
+            {
+                Destroy(slots[i]);
+            }
         }
+
+        slots = null;
     }
     IEnumerator talkingMole(string text)
     {

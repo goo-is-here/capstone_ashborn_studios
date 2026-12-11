@@ -23,6 +23,9 @@ public class lanternUpgrade : MonoBehaviour
 
     public void updateLanternPreview()
     {
+        if (nextLanternImage == null || store == null)
+            return;
+
         if (store.currentLantern + 1 < lanternTierSprites.Length)
         {
             nextLanternImage.sprite = lanternTierSprites[store.currentLantern + 1];
@@ -63,6 +66,8 @@ public class lanternUpgrade : MonoBehaviour
     GameObject[] slots;
     public void showRecipe()
     {
+        hideRecipe();
+
         if (store.currentLantern < store.lanternUpgrade.Count)
         {
             StartCoroutine(talkingMole(store.lanternUpgrade[store.currentLantern].moleComment));
@@ -86,10 +91,19 @@ public class lanternUpgrade : MonoBehaviour
     public void hideRecipe()
     {
         StopAllCoroutines();
+
+        if (slots == null)
+            return;
+
         for (int i = 0; i < slots.Length; i++)
         {
-            Destroy(slots[i]);
+            if (slots[i] != null)
+            {
+                Destroy(slots[i]);
+            }
         }
+
+        slots = null;
     }
     IEnumerator talkingMole(string text)
     {
