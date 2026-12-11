@@ -2560,13 +2560,8 @@ MonoBehaviour:
   - {fileID: 2114042653}
   playerCamera: {fileID: 117839226}
   timeToWaitBeforeGoingDown: 0.2
-<<<<<<< Updated upstream
-  digUpSound: {fileID: 0}
-  digDownSound: {fileID: 0}
-=======
-  digUpSound: {fileID: 8300000, guid: b604036b2d7e8b64689c40de5aa21a37, type: 3}
-  digDownSound: {fileID: 8300000, guid: 68a035079882bf347b39c01b89e9db6f, type: 3}
->>>>>>> Stashed changes
+  digUpSound: {fileID: 8300000, guid: 68a035079882bf347b39c01b89e9db6f, type: 3}
+  digDownSound: {fileID: 8300000, guid: b604036b2d7e8b64689c40de5aa21a37, type: 3}
   interactionTextBox: {fileID: 1264998727}
 --- !u!4 &112097328
 Transform:
