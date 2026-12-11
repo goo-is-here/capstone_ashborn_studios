@@ -9609,11 +9609,17 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2033181544}
   m_Mesh: {fileID: -6134458658867757819, guid: eb6fff5372d95154196e115e5d0ce88a, type: 3}
---- !u!1 &2047674991 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 267434432305664103, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
+--- !u!114 &2047674994 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 452978936330334254, guid: 1d0a71ec2e68bce43a0df5e0d98fdcf7, type: 3}
   m_PrefabInstance: {fileID: 8678092430102807404}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1 &2056541830
 GameObject:
   m_ObjectHideFlags: 0
@@ -10437,6 +10443,18 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 752432763}
     - target: {fileID: 283000495884013497, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: maxSpawnRadius
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 283000495884013497, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: minSpawnRadius
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 283000495884013497, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
+      propertyPath: maxVerticleOffset
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 283000495884013497, guid: 3a67e6cb2d270af4393662c6ffd184a7, type: 3}
       propertyPath: biomeOrigins.Array.data[1].y
       value: -140
       objectReference: {fileID: 0}
@@ -10576,7 +10594,7 @@ PrefabInstance:
     - target: {fileID: 5550883922436805368, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
       propertyPath: notificationText
       value: 
-      objectReference: {fileID: 2047674991}
+      objectReference: {fileID: 2047674994}
     - target: {fileID: 6142835144036939255, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
       propertyPath: m_Name
       value: PlayerObject
