@@ -267,6 +267,7 @@ MonoBehaviour:
   crafting: {fileID: 2670734393488881138}
   journal: {fileID: 0}
   settingsMenu: {fileID: 8366255446133173368}
+  inventory: {fileID: 1048728210573436511}
   tutorialObject: {fileID: 7303797292994939264}
   stuckbag: {fileID: 0}
   select: {fileID: 8300000, guid: e2e6cbbc016506d4d960d9989589b868, type: 3}
@@ -2048,6 +2049,7 @@ MonoBehaviour:
   - {fileID: 4280688653179455007}
   - {fileID: 450198640228779694}
   - {fileID: 8938751040449889703}
+  showingInventory: 0
   maxItem: 99
   selectedSlotNum: -1
   obj:

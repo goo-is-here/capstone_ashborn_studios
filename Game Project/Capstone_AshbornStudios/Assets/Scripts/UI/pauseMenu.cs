@@ -18,6 +18,7 @@ public class pauseMenu : MonoBehaviour, IDataPersistence
     public GameObject crafting;
     public GameObject journal;
     public GameObject settingsMenu;
+    public characterInventory inventory;
     private bool inSettings;
     bool seenTutorial;
     [SerializeField] GameObject tutorialObject;
@@ -45,7 +46,7 @@ public class pauseMenu : MonoBehaviour, IDataPersistence
     // Update is called once per frame
     void Update()
     {
-        if (pause.activeSelf || tutorialObject.activeSelf || crafting.activeSelf)
+        if (pause.activeSelf || tutorialObject.activeSelf || crafting.activeSelf || journal.GetComponent<Canvas>().enabled || inventory.showingInventory)
         {
             cont.canMove = false;
             Cursor.lockState = CursorLockMode.None;

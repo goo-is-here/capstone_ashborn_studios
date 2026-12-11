@@ -15,7 +15,7 @@ public class characterInventory : MonoBehaviour, IDataPersistence
     public GameObject hotBarSlotParent;
     public GameObject[] inventorySlotParent; 
     PlayerController player;
-    bool showingInventory = false;
+    public bool showingInventory = false;
     [SerializeField] int maxItem = 99;
     public int selectedSlotNum = -1;
     List<Item> tempList = new List<Item>();
