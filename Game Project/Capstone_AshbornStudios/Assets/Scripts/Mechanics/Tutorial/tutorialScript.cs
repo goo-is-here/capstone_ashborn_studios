@@ -7,7 +7,6 @@ public class tutorialScript : MonoBehaviour
     public int stringToDisplay;
     [SerializeField] GameObject leftArrow;
     [SerializeField] GameObject rightArrow;
-    [SerializeField] GameObject settings;
     // Update is called once per frame
     void Update()
     {
@@ -28,20 +27,16 @@ public class tutorialScript : MonoBehaviour
         {
             rightArrow.SetActive(true);
         }
-        for (int i = 0; i < tutorialInformation.Length; i++)
+        for(int i = 0; i < tutorialInformation.Length; i++)
         {
             if(i == stringToDisplay)
             {
-                tutorialInformation[stringToDisplay].SetActive(true);
+                tutorialInformation[i].SetActive(true);
             }
             else
             {
-                tutorialInformation[stringToDisplay].SetActive(false);
+                tutorialInformation[i].SetActive(false);
             }
-        }
-        if(settings.activeSelf && Input.GetKeyDown(KeyCode.Escape))
-        {
-            gameObject.SetActive(false);
         }
     }
 }

@@ -8,6 +8,7 @@ public class dirt : MonoBehaviour
     [HideInInspector] public bool open = true;
     [HideInInspector] public Material standMat;
     [SerializeField] Material hitMat;
+    public Color stand;
     public void setThis(int x, int y, int z)
     {
         this.x = x;

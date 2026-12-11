@@ -41,7 +41,11 @@ public class DirtGeneration : MonoBehaviour
                         GameObject newDirt = Instantiate(dirtPrefab, dirtPos, transform.rotation, transform);
                         newDirt.GetComponent<dirt>().setThis(i, j, k);
                         dirtParticles[i, j, k] = newDirt;
-                        
+                        float colorRandom = perlinNoise(0.5f, i, j, k);
+                        newDirt.GetComponent<MeshRenderer>().material.color = Color.white * colorRandom;
+                        newDirt.GetComponent<dirt>().stand = newDirt.GetComponent<MeshRenderer>().material.color;
+
+
                     }
                 }
             }

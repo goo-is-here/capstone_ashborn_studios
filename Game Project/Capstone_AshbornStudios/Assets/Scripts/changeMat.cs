@@ -50,7 +50,7 @@ public class changeMat : MonoBehaviour
     {
         if (other.CompareTag("Dirt"))
         {
-            other.GetComponent<MeshRenderer>().material.color = Color.white;
+            other.GetComponent<MeshRenderer>().material.color = other.GetComponent<dirt>().stand;
         }
     }
 }
