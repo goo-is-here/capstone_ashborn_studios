@@ -58,5 +58,8 @@ MonoBehaviour:
   - {fileID: 6259366905165291867, guid: 9f4ba10e9f967ce44b0440ba33323e66, type: 3}
   oreLimit: 8
   seed: 0
-  clutter: []
+  clutter:
+  - {fileID: 11400000, guid: 320c3966d06132a45acfd702d139c8eb, type: 2}
+  - {fileID: 11400000, guid: 6e38f053869156a4d81feae2aa90fb9d, type: 2}
+  - {fileID: 11400000, guid: 0030b3fe3e276f0489cccc4fc77bd56a, type: 2}
   clutterChance: 980
