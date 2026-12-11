@@ -13,18 +13,22 @@ MonoBehaviour:
   m_Name: Crystal_Reveal3
   m_EditorClassIdentifier: Assembly-CSharp::Recipe
   recipe:
-  - icon: {fileID: 21300000, guid: 9af2f49c2b0fe834b92204373e62cdac, type: 3}
-    enu: 2
-    Name: Copper
-    count: 32
-  - icon: {fileID: 21300000, guid: 32962a87414ccca4eb3398ea749d61a0, type: 3}
-    enu: 3
-    Name: Iron
+  - icon: {fileID: 21300000, guid: 6279112fd8e7a6f4489d6ca1e6568309, type: 3}
+    enu: 5
+    Name: 
+    count: 20
+  - icon: {fileID: 21300000, guid: ebf3bc353737c7448bc0bc8b43202499, type: 3}
+    enu: 16
+    Name: 
     count: 15
+  - icon: {fileID: 21300000, guid: b813310f38a89b74b87f038c8c09c41f, type: 3}
+    enu: 3
+    Name: 
+    count: 10
   madeName: 'Object Upgrade 3 '
-  moleComment: Let's add some more light with a fireplace
-  icon: {fileID: 21300000, guid: 0c4a06b4ee06a2b4ab1b85075857b797, type: 3}
+  moleComment: Here's where you'd display your crystals! If you had some...
+  icon: {fileID: 21300000, guid: dcf5e012df3cd2642ac9e3c3a4273d27, type: 3}
   objectToShow: 3
   rangeIncrease: 0
   slotsToAdd: 0
-  itemEnum: 15
+  itemEnum: 6

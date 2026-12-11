@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: Carpet_Reveal2
   m_EditorClassIdentifier: Assembly-CSharp::Recipe
   recipe:
-  - icon: {fileID: 21300000, guid: 5104bf576199c3e49933e8dc69fdeb27, type: 3}
+  - icon: {fileID: 21300000, guid: 6279112fd8e7a6f4489d6ca1e6568309, type: 3}
     enu: 5
-    Name: Quartz
+    Name: 
     count: 15
-  - icon: {fileID: 21300000, guid: 32962a87414ccca4eb3398ea749d61a0, type: 3}
+  - icon: {fileID: 21300000, guid: b813310f38a89b74b87f038c8c09c41f, type: 3}
     enu: 3
-    Name: Iron
+    Name: 
     count: 5
   madeName: 'Object Upgrade 2 '
-  moleComment: And a carpet to keep your feet off the cold ground?
-  icon: {fileID: 21300000, guid: 0c4a06b4ee06a2b4ab1b85075857b797, type: 3}
+  moleComment: This will help keep your feet a bit warmer.
+  icon: {fileID: 21300000, guid: 8be64875b86278a4189f4d36d60a21ec, type: 3}
   objectToShow: 2
   rangeIncrease: 0
   slotsToAdd: 0
-  itemEnum: 15
+  itemEnum: 6

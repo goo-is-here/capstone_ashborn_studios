@@ -8,13 +8,30 @@ public class toolUpgrade : MonoBehaviour
     PlayerController player;
     TextMeshProUGUI moleText;
     GameObject[] slots;
+    [Header("Tool Preview")]
+    [SerializeField] Image nextToolImage;
+    [SerializeField] Sprite[] toolTierSprites;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerController>();
         moleText = store.moleText;
+
+        updateToolPreview();
     }
 
+    public void updateToolPreview()
+    {
+        if (store.currentTool + 1 < toolTierSprites.Length)
+        {
+            nextToolImage.sprite = toolTierSprites[store.currentTool + 1];
+            nextToolImage.gameObject.SetActive(true);
+        }
+        else
+        {
+            nextToolImage.gameObject.SetActive(false);
+        }
+    }
     // Update is called once per frame
     public void toolUpgradeAction()
     {
@@ -22,19 +39,30 @@ public class toolUpgrade : MonoBehaviour
         if(store.currentTool < store.toolUpgrades.Count)
         {
             store.removeItems(store.toolUpgrades[store.currentTool]);
+
             player.diggingRange += store.toolUpgrades[store.currentTool].rangeIncrease;
             player.upgradeClaws();
+
             hideRecipe();
-            showRecipe();
+
+            store.currentTool++;
+
+            updateToolPreview(); // Refresh tool image immediately
+
             store.clearText();
             store.buyItem();
+
+            showRecipe();
+
+
         }
-        store.currentTool++;
+        
     }
     
     public void showRecipe()
     {
-        
+        updateToolPreview();
+
         if (store.currentTool < store.toolUpgrades.Count)
         {
             StartCoroutine(talkingMole(store.toolUpgrades[store.currentTool].moleComment));

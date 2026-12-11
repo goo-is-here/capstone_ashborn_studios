@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 258b444cd877a234ca6296c9a479c3e8, type: 3}
+  m_Name: Lantern Upgrade T4
+  m_EditorClassIdentifier: Assembly-CSharp::Recipe
+  recipe:
+  - icon: {fileID: 21300000, guid: 6279112fd8e7a6f4489d6ca1e6568309, type: 3}
+    enu: 5
+    Name: 
+    count: 10
+  - icon: {fileID: 21300000, guid: 378c58817eadefc419cc6583d376a049, type: 3}
+    enu: 8
+    Name: 
+    count: 25
+  madeName: 
+  moleComment: This adds 8 meters to your gem detection and light!
+  icon: {fileID: 21300000, guid: 2edb2b32dc15af24f9af4cb9de22f515, type: 3}
+  objectToShow: 0
+  rangeIncrease: 8
+  slotsToAdd: 0
+  itemEnum: 0

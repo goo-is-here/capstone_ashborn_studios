@@ -8,13 +8,29 @@ public class lanternUpgrade : MonoBehaviour
     TextMeshProUGUI moleText;
     public PlayerController cont;
     public Lantern lantern;
+    [Header("Lantern Preview")]
+    [SerializeField] Image nextLanternImage;
+    [SerializeField] Sprite[] lanternTierSprites;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        if(store != null)
+        if (store != null)
         {
-
             moleText = store.moleText;
+            updateLanternPreview();
+        }
+    }
+
+    public void updateLanternPreview()
+    {
+        if (store.currentLantern + 1 < lanternTierSprites.Length)
+        {
+            nextLanternImage.sprite = lanternTierSprites[store.currentLantern + 1];
+            nextLanternImage.gameObject.SetActive(true);
+        }
+        else
+        {
+            nextLanternImage.gameObject.SetActive(false);
         }
     }
     public void lanternUnlockAction()
@@ -23,14 +39,21 @@ public class lanternUpgrade : MonoBehaviour
         if (store.currentLantern < store.lanternUpgrade.Count)
         {
             store.removeItems(store.lanternUpgrade[store.currentLantern]);
+
             cont.EquipLantern();
             lantern.upgradeLantern();
+
             hideRecipe();
-            showRecipe();
+
+            store.currentLantern++;
+
+            updateLanternPreview();
+
             store.clearText();
             store.buyItem();
+
+            showRecipe();
         }
-        store.currentLantern++;
     }
     GameObject[] slots;
     public void showRecipe()

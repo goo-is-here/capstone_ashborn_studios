@@ -13,18 +13,22 @@ MonoBehaviour:
   m_Name: Table Set_Reveal4
   m_EditorClassIdentifier: Assembly-CSharp::Recipe
   recipe:
-  - icon: {fileID: 21300000, guid: 9af2f49c2b0fe834b92204373e62cdac, type: 3}
-    enu: 2
-    Name: Copper
-    count: 32
-  - icon: {fileID: 21300000, guid: 32962a87414ccca4eb3398ea749d61a0, type: 3}
+  - icon: {fileID: 21300000, guid: 1ec70ed47c6c8c741b6e2c183b8c6e02, type: 3}
+    enu: 11
+    Name: 
+    count: 30
+  - icon: {fileID: 21300000, guid: b813310f38a89b74b87f038c8c09c41f, type: 3}
     enu: 3
-    Name: Iron
+    Name: 
     count: 15
+  - icon: {fileID: 21300000, guid: 834ffe7bcc3749a41ba3dedf4090bfdf, type: 3}
+    enu: 13
+    Name: 
+    count: 10
   madeName: 'Object Upgrade 3 '
-  moleComment: Let's add some more light with a fireplace
-  icon: {fileID: 21300000, guid: 0c4a06b4ee06a2b4ab1b85075857b797, type: 3}
-  objectToShow: 3
+  moleComment: A nice place for you to sit and eat while you stare at the wall!
+  icon: {fileID: 21300000, guid: 9fca9c08ffc074440b41f89aad33f2ab, type: 3}
+  objectToShow: 4
   rangeIncrease: 0
   slotsToAdd: 0
-  itemEnum: 15
+  itemEnum: 6

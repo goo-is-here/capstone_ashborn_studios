@@ -22,7 +22,7 @@ MonoBehaviour:
     Name: 
     count: 10
   madeName: Claw Upgrade T3
-  moleComment: This will increase your digging range by 1 meter
+  moleComment: This will increase your digging Area of Effect by 1 meter!
   icon: {fileID: 21300000, guid: 9c9ac5fd8fdbfe748a905ad80ee36f04, type: 3}
   objectToShow: 0
   rangeIncrease: 1

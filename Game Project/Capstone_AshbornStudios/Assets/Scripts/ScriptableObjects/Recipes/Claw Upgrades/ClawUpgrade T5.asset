@@ -13,12 +13,16 @@ MonoBehaviour:
   m_Name: ClawUpgrade T5
   m_EditorClassIdentifier: Assembly-CSharp::Recipe
   recipe:
-  - icon: {fileID: 21300000, guid: 5996d01015b0a1440a8c2c389c0cf13a, type: 3}
-    enu: 4
-    Name: Lemstone
+  - icon: {fileID: 21300000, guid: 1ec70ed47c6c8c741b6e2c183b8c6e02, type: 3}
+    enu: 11
+    Name: 
+    count: 35
+  - icon: {fileID: 21300000, guid: 834ffe7bcc3749a41ba3dedf4090bfdf, type: 3}
+    enu: 13
+    Name: 
     count: 20
   madeName: Claw Upgrade T5
-  moleComment: This will increase your digging range by 1 meter
+  moleComment: This will increase your digging Area of Effect by 1 meter!
   icon: {fileID: 21300000, guid: abc6b0e542d11964398912604f368d53, type: 3}
   objectToShow: 0
   rangeIncrease: 1

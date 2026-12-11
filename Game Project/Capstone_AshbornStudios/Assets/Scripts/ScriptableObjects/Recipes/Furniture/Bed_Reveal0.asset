@@ -13,22 +13,22 @@ MonoBehaviour:
   m_Name: Bed_Reveal0
   m_EditorClassIdentifier: Assembly-CSharp::Recipe
   recipe:
-  - icon: {fileID: 21300000, guid: 36bd5b3f17b5bd548bb2c853e0c9265a, type: 3}
+  - icon: {fileID: 21300000, guid: 5996d01015b0a1440a8c2c389c0cf13a, type: 3}
     enu: 4
-    Name: Lemstone
+    Name: 
     count: 10
-  - icon: {fileID: 21300000, guid: 9af2f49c2b0fe834b92204373e62cdac, type: 3}
+  - icon: {fileID: 21300000, guid: a559373fca1c3e247915978717fe1739, type: 3}
     enu: 2
-    Name: Copper
+    Name: 
     count: 15
-  - icon: {fileID: 21300000, guid: 9459ee2a6b9d38b4394e0eae894a4e64, type: 3}
+  - icon: {fileID: 21300000, guid: b023d1e685ed1524fb2bec887cee46b0, type: 3}
     enu: 1
-    Name: Coal
+    Name: 
     count: 10
   madeName: 
   moleComment: How about adding a nice warm bed to get cozy?
   icon: {fileID: 21300000, guid: 12fad4c046b856c4db8a5e0e43351e35, type: 3}
-  objectToShow: 1
+  objectToShow: 0
   rangeIncrease: 0
   slotsToAdd: 0
   itemEnum: 6

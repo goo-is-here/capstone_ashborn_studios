@@ -16,13 +16,13 @@ MonoBehaviour:
   - icon: {fileID: 21300000, guid: 5996d01015b0a1440a8c2c389c0cf13a, type: 3}
     enu: 4
     Name: 
-    count: 20
+    count: 1
   - icon: {fileID: 21300000, guid: a559373fca1c3e247915978717fe1739, type: 3}
     enu: 2
     Name: 
-    count: 5
+    count: 1
   madeName: Claw Upgrade T2
-  moleComment: This will increase your digging range by 1 meter
+  moleComment: This will increase your digging Area of Effect by 1 meter!
   icon: {fileID: 21300000, guid: ebc612f3897fece4b9a60806ae57febc, type: 3}
   objectToShow: 0
   rangeIncrease: 1
