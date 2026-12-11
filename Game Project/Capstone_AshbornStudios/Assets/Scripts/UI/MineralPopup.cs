@@ -5,7 +5,7 @@ using UnityEngine.UI;
 public class MineralPopup : MonoBehaviour
 {
     public TMP_Text itemText;
-    public Image icon;
+    //public Image icon;
     public float duration = 5.0f;
 
     public void SpawnPopup(string itemName, int numCollected)
