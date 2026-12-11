@@ -76,7 +76,10 @@ public class InputHandler : MonoBehaviour
         sprintAction.performed -= OnSprintPerformed;
         journalAction.performed -= OnOpenJournalPerformed;
         interactAction.performed -= OnInteractionPerformed;
+
+        altFireAction.performed -= OnAltFirePerformed;
         altFireAction.canceled -= OnAltFireCanceled;
+
     }
     public float getForward()
     {
