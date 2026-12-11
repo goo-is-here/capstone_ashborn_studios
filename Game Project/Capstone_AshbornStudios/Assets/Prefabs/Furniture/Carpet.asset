@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 75862d49135244142a0a4bdbaabbce77, type: 3}
-  m_Name: Bookshelf
+  m_Name: Carpet
   m_EditorClassIdentifier: Assembly-CSharp::FurnitureObject
-  itemName: Bookcase
-  icon: {fileID: 21300000, guid: f28417b90122b684ea6aef92974b1e97, type: 3}
+  itemName: Carpet
+  icon: {fileID: 21300000, guid: 6b6f94376b205c240bec9d02c6eb5bc0, type: 3}
   enu: 6
-  worldPrefab: {fileID: 8137655733192397857, guid: 44e7efd73c9d7254ba38c4cca6526cae, type: 3}
+  worldPrefab: {fileID: 6166810403363558546, guid: 2bc09683041ba364882e89df3635c0f9, type: 3}
