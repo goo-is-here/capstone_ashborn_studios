@@ -26,6 +26,7 @@ public class SpawnGems : MonoBehaviour, IDataPersistence
     public GameObject[] biomeFourGems = new GameObject[3];
     public GameObject[] biomeFiveGems = new GameObject[3];
     public GameObject[] biomeSixGems = new GameObject[3];
+    public GameObject winDisplay;
 
     //the above arrays get added to the refrences array to centralize everything
 
@@ -49,6 +50,7 @@ public class SpawnGems : MonoBehaviour, IDataPersistence
             spawnNewGems(2);
             spawnNewGems(3);
         }
+        winDisplay.SetActive(false);
     }
 
     //loads gems positions and created gems
@@ -77,6 +79,31 @@ public class SpawnGems : MonoBehaviour, IDataPersistence
                 }
             }
         }
+    }
+    bool winDisplayed = false;
+    void Update()
+    {
+        if (!winDisplayed)
+        {
+            bool win = true;
+            for (int i = 0; i < GemManager.collectedGems.Length; i++)
+            {
+                if (!GemManager.collectedGems[i])
+                {
+                    win = false;
+                }
+            }
+            if (win)
+            {
+                winDisplay.SetActive(true);
+            }
+        }
+        
+    }
+    private IEnumerator turnOff()
+    {
+        yield return new WaitForSeconds(5f);
+        winDisplay.SetActive(true);
     }
 
     private IEnumerator SetGemAsCollectedAfterLoad(gem gem)

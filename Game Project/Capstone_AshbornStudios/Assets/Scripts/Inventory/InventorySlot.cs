@@ -10,6 +10,8 @@ public class InventorySlot : MonoBehaviour
     public GameObject selectedSlot;
     public int slotIndex = -1;
     characterInventory inventory;
+    public AudioSource source;
+    public AudioClip clip;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
@@ -42,6 +44,7 @@ public class InventorySlot : MonoBehaviour
     {
         if(inventory != null)
         {
+            source.PlayOneShot(clip);
             if(inventory.selectedSlotNum < 0)
             {
                 inventory.selectedSlotNum = slotIndex;
