@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5601ed1708220a04aafc085ab4499602, type: 3}
   m_Name: LanternRangeIncreaseEffectOne
   m_EditorClassIdentifier: Assembly-CSharp::LanternRangeIncreaseEffect
-  rangeIncrease: 0.2
+  rangeIncrease: 2

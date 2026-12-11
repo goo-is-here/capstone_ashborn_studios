@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56e0e30c24056448bbe0d02fff7320f, type: 3}
   m_Name: SpeedUpEffectOne
   m_EditorClassIdentifier: Assembly-CSharp::SpeedUpEffect
-  moveSpeedMultiplier: 1.5
+  moveSpeedMultiplier: 1.1

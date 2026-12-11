@@ -225,7 +225,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lantern
   lanternMat: {fileID: 2100000, guid: 5cb564fa82dfb294692bc97ef09683fa, type: 2}
-  defaultDetectionDistance: 50
+  defaultDetectionDistance: 15
   detectionDistanceModifier: 1
   player: {fileID: 0}
   defaultBrightness: 0.5
