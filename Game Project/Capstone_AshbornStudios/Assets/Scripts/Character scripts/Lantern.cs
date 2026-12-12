@@ -33,7 +33,7 @@ public class Lantern : MonoBehaviour, IDataPersistence
     [SerializeField] private float speed = 2f;
 
     private int tweenId = -1;
-
+    public bool isActive = false;
     public void SaveData(ref GameData data)
     {
         data.distanceModifier = detectionDistanceModifier;

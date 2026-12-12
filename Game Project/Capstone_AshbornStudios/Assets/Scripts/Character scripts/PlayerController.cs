@@ -573,15 +573,15 @@ public class PlayerController : MonoBehaviour, IDataPersistence
 
     public void EquipLantern()
     {
-        if (lantern == null)
+        if (lantern == null || !lantern.lanternUnlocked)
             return;
 
-        if (lantern.lanternUnlocked)
-        {
-            lantern.GetComponent<MeshRenderer>().enabled = true;
-            lantern.GetComponent<Light>().enabled = true;
-            sfxAudioSource.PlayOneShot(lanternEquip);
-        }
+        lantern.GetComponent<MeshRenderer>().enabled = true;
+        lantern.GetComponent<Light>().enabled = true;
+
+        lantern.isActive = true;
+
+        sfxAudioSource.PlayOneShot(lanternEquip);
     }
 
     public void UnequipLantern()
@@ -592,9 +592,9 @@ public class PlayerController : MonoBehaviour, IDataPersistence
         lantern.GetComponent<MeshRenderer>().enabled = false;
         lantern.GetComponent<Light>().enabled = false;
 
+        lantern.isActive = false;
+
         if (lantern.lanternUnlocked)
-        {
             sfxAudioSource.PlayOneShot(lanternUnequip);
-        }
     }
 }

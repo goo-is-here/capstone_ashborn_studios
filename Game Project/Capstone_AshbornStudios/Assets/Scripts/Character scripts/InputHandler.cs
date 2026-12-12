@@ -66,7 +66,7 @@ public class InputHandler : MonoBehaviour
         journalAction.performed += OnOpenJournalPerformed;
         interactAction.performed += OnInteractionPerformed;
         altFireAction.performed += OnAltFirePerformed;
-        altFireAction.canceled += OnAltFireCanceled;
+        //altFireAction.canceled += OnAltFireCanceled;
 
     }
     private void OnDisable()
@@ -78,7 +78,7 @@ public class InputHandler : MonoBehaviour
         interactAction.performed -= OnInteractionPerformed;
 
         altFireAction.performed -= OnAltFirePerformed;
-        altFireAction.canceled -= OnAltFireCanceled;
+        //altFireAction.canceled -= OnAltFireCanceled;
 
     }
     public float getForward()
@@ -136,8 +136,16 @@ public class InputHandler : MonoBehaviour
 
     private void OnAltFirePerformed(InputAction.CallbackContext context)
     {
-        controller.EquipLantern();
+        if (controller.lantern == null)
+            return;
 
+        if (controller.lantern.lanternUnlocked == false)
+            return;
+
+        if (controller.lantern.isActive)
+            controller.UnequipLantern();
+        else
+            controller.EquipLantern();
     }
 
     private void OnAltFireCanceled(InputAction.CallbackContext context)
