@@ -10,6 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1828212339268005308}
   - component: {fileID: 6816702556261226747}
+  - component: {fileID: 6809689495072482446}
+  - component: {fileID: -8038903023392537667}
+  - component: {fileID: 5418363530706522077}
   m_Layer: 0
   m_Name: Gravite
   m_TagString: Untagged
@@ -52,6 +55,85 @@ MonoBehaviour:
   count: 1
   enu: 11
   worldPrefab: {fileID: 11400000, guid: 463af585909240a4a9d9f9989fdefc3a, type: 2}
+--- !u!135 &6809689495072482446
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4847111815137361963}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!33 &-8038903023392537667
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4847111815137361963}
+  m_Mesh: {fileID: -4377880769017252649, guid: 7cdc7942b2476b8469170ac13a77ca6e, type: 3}
+--- !u!23 &5418363530706522077
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4847111815137361963}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: ae0ae1f26f21a40478b8b9641a8c5397, type: 2}
+  - {fileID: 2100000, guid: 9d884bbc55d47484db9e67dac7aaf0ee, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1001 &6391349298185287434
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -74,15 +156,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7cdc7942b2476b8469170ac13a77ca6e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10.34855
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7cdc7942b2476b8469170ac13a77ca6e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.0880723
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7cdc7942b2476b8469170ac13a77ca6e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.8228865
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7cdc7942b2476b8469170ac13a77ca6e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -152,15 +234,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 13051cce53a28294eaa9424f11817a9f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10.34855
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 13051cce53a28294eaa9424f11817a9f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 13051cce53a28294eaa9424f11817a9f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.8228865
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 13051cce53a28294eaa9424f11817a9f, type: 3}
       propertyPath: m_LocalRotation.w

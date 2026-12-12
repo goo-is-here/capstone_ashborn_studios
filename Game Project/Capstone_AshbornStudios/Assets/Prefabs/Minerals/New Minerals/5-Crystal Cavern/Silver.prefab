@@ -63,6 +63,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e6ec370c38397ad4c88f6a66ad891b76, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1479373643264082759}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e6ec370c38397ad4c88f6a66ad891b76, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -3073220874630557390}
   m_SourcePrefab: {fileID: 100100000, guid: e6ec370c38397ad4c88f6a66ad891b76, type: 3}
 --- !u!1 &6655244415067072733 stripped
 GameObject:
@@ -87,3 +90,24 @@ MonoBehaviour:
   count: 1
   enu: 16
   worldPrefab: {fileID: 11400000, guid: 8d415fb17015a4c4ca28962fd609da5d, type: 2}
+--- !u!135 &-3073220874630557390
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6655244415067072733}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}

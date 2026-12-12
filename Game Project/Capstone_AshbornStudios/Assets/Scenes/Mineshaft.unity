@@ -10596,6 +10596,10 @@ PrefabInstance:
       propertyPath: notificationText
       value: 
       objectReference: {fileID: 2047674994}
+    - target: {fileID: 5550883922436805368, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: defaultDetectionDistance
+      value: 32
+      objectReference: {fileID: 0}
     - target: {fileID: 6142835144036939255, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
       propertyPath: m_Name
       value: PlayerObject

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6692602348272556780}
   - component: {fileID: 8864228837008600614}
   - component: {fileID: -4605936870336321439}
+  - component: {fileID: -8419310388289743895}
   m_Layer: 0
   m_Name: Gold
   m_TagString: Untagged
@@ -109,3 +110,24 @@ MonoBehaviour:
   count: 1
   enu: 13
   worldPrefab: {fileID: 11400000, guid: aa98eb76c56577543ba6d2caa2a4f446, type: 2}
+--- !u!135 &-8419310388289743895
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6918915896924983283}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}
