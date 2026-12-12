@@ -7574,6 +7574,11 @@ Transform:
   - {fileID: 1343771693}
   m_Father: {fileID: 702522179}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!20 &539409537 stripped
+Camera:
+  m_CorrespondingSourceObject: {fileID: 7051656142838896698, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+  m_PrefabInstance: {fileID: 1102696347}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &541253797 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e41cf69f89d07ce4b9d971712debdf4c, type: 3}
@@ -15185,6 +15190,10 @@ PrefabInstance:
       propertyPath: mineralPopupSpawner
       value: 
       objectReference: {fileID: 2135957009}
+    - target: {fileID: 8698987365850032342, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'm_Cameras.Array.data[0]'
+      value: 
+      objectReference: {fileID: 539409537}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
