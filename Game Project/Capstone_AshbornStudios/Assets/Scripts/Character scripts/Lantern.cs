@@ -54,16 +54,6 @@ public class Lantern : MonoBehaviour, IDataPersistence
         pLight = GetComponent<Light>();
         StartCoroutine(DelayedStart());
         brightnessRange = maxBrightness - minBrightness;
-        if (lanternUnlocked)
-        {
-            pLight.enabled = true;
-            lanternMesh.enabled = true;
-        }
-        else
-        {
-            pLight.enabled = false;
-            lanternMesh.enabled = false;
-        }
     }
 
     private IEnumerator DelayedStart()
@@ -117,8 +107,10 @@ public class Lantern : MonoBehaviour, IDataPersistence
             float distanceFromGem = Vector3.Distance(transform.position, closestGem.transform.position);
             if (distanceFromGem < defaultDetectionDistance * detectionDistanceModifier)
             {
+                print("Displaying Popup");
                 if (canDisplayText && !alreadyDisplayedText)
                 {
+                    print("Displaying Popup");
                     alreadyDisplayedText = true;
                     StartCoroutine(DisplayPopup());
                 }
@@ -170,6 +162,7 @@ public class Lantern : MonoBehaviour, IDataPersistence
 
     IEnumerator DisplayPopup()
     {
+        canDisplayText = false;
         notificationText.gameObject.SetActive(true);
         yield return new WaitForSeconds(5.0f);
 

@@ -970,7 +970,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5957200391806542604}
   - component: {fileID: 7051656142838896698}
-  - component: {fileID: 2545595619887790303}
   - component: {fileID: 3203710442171124944}
   m_Layer: 3
   m_Name: HandsCam
@@ -1045,14 +1044,6 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!81 &2545595619887790303
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1530570083251431232}
-  m_Enabled: 1
 --- !u!114 &3203710442171124944
 MonoBehaviour:
   m_ObjectHideFlags: 0
