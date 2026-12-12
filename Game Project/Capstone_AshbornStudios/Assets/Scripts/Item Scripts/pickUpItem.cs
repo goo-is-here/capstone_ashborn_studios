@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+
 public class pickUpItem : MonoBehaviour
 {
     public string itemName;
@@ -8,25 +9,52 @@ public class pickUpItem : MonoBehaviour
     public int count = 1;
     public ItemEnum enu;
     public BlockObject worldPrefab;
+
     bool collected = false;
-    //gets player
+    bool canBeCollected = true;
+
     GameObject player;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player");
     }
+
+    public void StartPickupCooldown(float delay)
+    {
+        canBeCollected = false;
+        StartCoroutine(PickupCooldown(delay));
+    }
+
+    IEnumerator PickupCooldown(float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        canBeCollected = true;
+    }
+
     private void OnTriggerEnter(Collider other)
     {
-        print(other.gameObject.tag);
-        if (other.gameObject.CompareTag("Player") && !collected)
+        if (other.gameObject.CompareTag("Player") &&
+            !collected && canBeCollected)
         {
             collected = true;
-            Item ite = new Item(itemName, description, icon, count, enu, worldPrefab.dropped);
-            player.gameObject.GetComponent<PlayerController>().addItemInventory(ite, this);
+
+            Item ite = new Item(
+                itemName,
+                description,
+                icon,
+                count,
+                enu,
+                worldPrefab.dropped
+            );
+
+            player.gameObject.GetComponent<PlayerController>()
+                .addItemInventory(ite, this);
+
             itemDestroy();
         }
     }
+
     public void itemDestroy()
     {
         Destroy(this.gameObject);

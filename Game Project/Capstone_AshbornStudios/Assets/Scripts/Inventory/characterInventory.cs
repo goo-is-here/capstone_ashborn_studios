@@ -190,14 +190,28 @@ public class characterInventory : MonoBehaviour, IDataPersistence
 
     private void dropItem()
     {
-        if(selectedSlotNum >= 0 && selectedSlotNum < inventoryItemList.Length && inventoryItemList[selectedSlotNum] != null && inventoryItemList[selectedSlotNum].enu != ItemEnum.NULL)
+        if (selectedSlotNum >= 0 &&
+            selectedSlotNum < inventoryItemList.Length &&
+            inventoryItemList[selectedSlotNum] != null &&
+            inventoryItemList[selectedSlotNum].enu != ItemEnum.NULL)
         {
             print(player.gameObject);
+
             Vector3 pos = player.transform.TransformPoint(Vector3.forward * spawnDistance);
-            GameObject drop = Instantiate(inventoryItemList[selectedSlotNum].worldPrefab, pos, player.transform.rotation);
-            //drop.GetComponent<Rigidbody>().AddForce(player.transform.forward * throwSpeed);
+
+            GameObject drop = Instantiate(
+                inventoryItemList[selectedSlotNum].worldPrefab,
+                pos,
+                player.transform.rotation
+            );
+
             pickUpItem dropVariables = drop.GetComponent<pickUpItem>();
+
             dropVariables.count = inventoryItemList[selectedSlotNum].count;
+
+            // Prevent immediate pickup for 1 second
+            dropVariables.StartPickupCooldown(1f);
+
             inventoryItemList[selectedSlotNum] = null;
             updateDisplayedInventory();
         }

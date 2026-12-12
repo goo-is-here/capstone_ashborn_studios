@@ -2207,7 +2207,7 @@ MonoBehaviour:
   hotBarSlots: 6
   numSlots: 12
   numSlotsPerRow: 6
-  spawnDistance: 10
+  spawnDistance: 3
   throwSpeed: 2
   slotPrefab: {fileID: 6478262260705558053, guid: 75a8f019e92000d4084599af9a79f498, type: 3}
   hotBarSlotParent: {fileID: 7724796452878400673}
@@ -2220,14 +2220,30 @@ MonoBehaviour:
   selectedSlotNum: -1
   tempList: []
   obj:
-  - {fileID: 7893195239258670757, guid: a63e5038837ac834d9bca4907c46eaaf, type: 3}
-  - {fileID: -5463139088559659145, guid: a3f64b4d0efc2e842a88917872542366, type: 3}
-  - {fileID: -8007934190874476620, guid: ea610af27e7becd4f98b1c0bbd456bf5, type: 3}
-  - {fileID: 810175870960664244, guid: d32cd01629769014e9141e51b2ef0760, type: 3}
-  - {fileID: 1798692737197306483, guid: 985e9d5bf4582a94b88a4fc1c461c8a4, type: 3}
+  - {fileID: 8903058532845498541, guid: 522c6b96c89bd3042b844b501cbcb066, type: 3}
+  - {fileID: 1613333545657514044, guid: a31120af2a69a99478a0d9d9265eacd7, type: 3}
+  - {fileID: 4050724429416323976, guid: 9e6168855d42224428362dec4d34ded8, type: 3}
+  - {fileID: -3960464472579599977, guid: 06531de1c6599f04399e3720694f7a8f, type: 3}
+  - {fileID: -7119197955674388999, guid: a515a51460addb240aee65da9acf39f5, type: 3}
+  - {fileID: 5298797023588097088, guid: 140ad8cd7a1f88b47a5ac3a19516d9d9, type: 3}
+  - {fileID: 243181291314796133, guid: 53a0daaa3321e2a42a3c0e37dce986df, type: 3}
+  - {fileID: -8125690924406387340, guid: f8d324acbcc0b4042a5f53dc60222fdb, type: 3}
+  - {fileID: -720108141350488586, guid: 9f4ba10e9f967ce44b0440ba33323e66, type: 3}
+  - {fileID: 6816702556261226747, guid: da874d18eb0dfa341ac75d558b145b68, type: 3}
+  - {fileID: -4281340167766397869, guid: f9fd2ae3fee011044b6c2b5d9415fd19, type: 3}
+  - {fileID: -4605936870336321439, guid: a6643fb3d8ce3fb4392c8eea99d43fdc, type: 3}
+  - {fileID: -1755984569080593218, guid: cde86d01e2d6eee468ac6e7f931da25e, type: 3}
+  - {fileID: 4556992861378379899, guid: bf679a0a0172a2143918393afa63ceeb, type: 3}
+  - {fileID: 1479373643264082759, guid: 3289954f6ece04744ab7ae2469202111, type: 3}
+  - {fileID: 7031472650361956332, guid: f528290da68539848b692d240099e890, type: 3}
+  - {fileID: -1918790247756729933, guid: 6f1c8a583643d6042b8324caf40f4238, type: 3}
+  - {fileID: 8482704518995649301, guid: 1261652e42af0d244ad073f8931b3f7d, type: 3}
   furniture:
   - {fileID: 11400000, guid: 30e5183f1d63e134da3e7ed481f617de, type: 2}
-  - {fileID: 11400000, guid: 7b3399cad6364e94a8ff42d786490eb9, type: 2}
+  - {fileID: 11400000, guid: c373585948b502445882294d75efc9b4, type: 2}
+  - {fileID: 11400000, guid: bff110b78a008c84798748d3c9a9b831, type: 2}
+  - {fileID: 11400000, guid: 49558bed01728c944879c35a4dbd8a6c, type: 2}
+  - {fileID: 11400000, guid: 5b9eb452b244ecf4b8f1336245016373, type: 2}
   placeItem: {fileID: 0}
   furnitureToDestroy: {fileID: 0}
   select: {fileID: 8300000, guid: 1bd9b5e29c4788d498e714e4f3d9c5dc, type: 3}
