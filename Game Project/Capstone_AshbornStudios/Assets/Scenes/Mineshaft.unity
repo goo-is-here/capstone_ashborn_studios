@@ -4337,6 +4337,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 963330894}
   m_Mesh: {fileID: -6134458658867757819, guid: eb6fff5372d95154196e115e5d0ce88a, type: 3}
+--- !u!20 &979098084 stripped
+Camera:
+  m_CorrespondingSourceObject: {fileID: 7051656142838896698, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+  m_PrefabInstance: {fileID: 4218721442534786265}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1044460230
 GameObject:
   m_ObjectHideFlags: 0
@@ -10611,6 +10616,14 @@ PrefabInstance:
       propertyPath: mineralPopupSpawner
       value: 
       objectReference: {fileID: 8678092430102807407}
+    - target: {fileID: 8698987365850032342, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: m_Cameras.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698987365850032342, guid: 4fcb3f7b45d726847ae808ae5b6b547b, type: 3}
+      propertyPath: 'm_Cameras.Array.data[0]'
+      value: 
+      objectReference: {fileID: 979098084}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
