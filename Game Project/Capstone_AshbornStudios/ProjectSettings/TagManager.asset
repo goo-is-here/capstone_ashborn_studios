@@ -23,6 +23,7 @@ TagManager:
   - FurnitureManager
   - Temp
   - DirtGen
+  - Loading
   layers:
   - Default
   - TransparentFX

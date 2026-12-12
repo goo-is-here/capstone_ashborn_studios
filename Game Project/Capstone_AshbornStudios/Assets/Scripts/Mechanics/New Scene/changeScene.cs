@@ -15,11 +15,16 @@ public class  changeScene : MonoBehaviour
     int zThis;
     public string interactionText;
     public TextMeshProUGUI interactionTextBox;
-
+    GameObject loading;
     bool alreadyDisabled = false;
 
     private void Start()
     {
+        loading = GameObject.FindGameObjectWithTag("Loading");
+        if (loading != null)
+        {
+            loading.SetActive(false);
+        }
         player = GameObject.FindGameObjectWithTag("Player");
         GameObject temp = GameObject.FindGameObjectWithTag("DirtGen");
         if(temp != null)
@@ -64,6 +69,10 @@ public class  changeScene : MonoBehaviour
     }
     IEnumerator waitLoad()
     {
+        if(loading != null)
+        {
+            loading.SetActive(true);
+        }
         DataPersistenceManager.instance.SaveGame();
         yield return new WaitForSeconds(0.5f);
         SceneManager.LoadScene(index);
